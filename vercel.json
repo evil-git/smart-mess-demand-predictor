@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "daily-kitchen-briefing": {
+      "schedule": "0 6 * * *",
+      "timezone": "Asia/Kolkata",
+      "path": "/api/cron/briefing",
+      "requestMethod": "POST"
+    }
+  }
+}

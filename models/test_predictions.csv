@@ -1,0 +1,881 @@
+date,hostel_name,meal_type,day_of_week,day_of_week_num,month,is_weekend,is_public_holiday,semester_phase,weather,temperature_c,menu_item,menu_popularity_score,registered_students,prev_day_same_meal_attendance,rolling_7d_meal_avg,actual_meals_served,naive_meals_prepared,naive_waste_kg,predicted_meals,abs_error
+2025-11-07,Boys Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Rainy,20.9,Aloo Paratha & Curd,4.6,606,328.0,343.3,445,404,0.0,402,43
+2025-11-07,Boys Hostel 1,Lunch,Friday,4,11,0,0,Regular,Rainy,20.9,Hyderabadi Veg Biryani & Raita,4.9,606,565.0,470.4,606,568,0.0,609,3
+2025-11-07,Boys Hostel 1,Snacks,Friday,4,11,0,0,Regular,Rainy,20.9,Biscuits & Tea,2.5,606,295.0,284.7,296,312,5.6,299,3
+2025-11-07,Boys Hostel 1,Dinner,Friday,4,11,0,0,Regular,Rainy,20.9,Soyabean Curry & Roti,2.3,606,561.0,506.3,480,556,26.6,504,24
+2025-11-07,Boys Hostel 2,Breakfast,Friday,4,11,0,0,Regular,Rainy,20.9,Plain Dalia & Sprouts,1.9,459,249.0,238.3,255,287,11.2,244,11
+2025-11-07,Boys Hostel 2,Lunch,Friday,4,11,0,0,Regular,Rainy,20.9,Rajma Chawal & Papad,4.6,459,315.0,365.1,459,422,0.0,438,21
+2025-11-07,Boys Hostel 2,Snacks,Friday,4,11,0,0,Regular,Rainy,20.9,Aloo Tikki Chaat,4.2,459,,216.1,264,244,0.0,280,16
+2025-11-07,Boys Hostel 2,Dinner,Friday,4,11,0,0,Regular,Rainy,20.9,Soyabean Curry & Roti,2.3,459,327.0,356.3,369,417,16.8,351,18
+2025-11-07,Girls Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Rainy,20.9,Bread Omelette / Toast,3.5,493,298.0,310.7,327,359,11.2,339,12
+2025-11-07,Girls Hostel 1,Lunch,Friday,4,11,0,0,Regular,Rainy,20.9,Rajma Chawal & Papad,4.6,493,428.0,423.9,478,457,0.0,474,4
+2025-11-07,Girls Hostel 1,Snacks,Friday,4,11,0,0,Regular,Rainy,20.9,Biscuits & Tea,2.5,493,298.0,274.9,274,298,8.4,282,8
+2025-11-07,Girls Hostel 1,Dinner,Friday,4,11,0,0,Regular,Rainy,20.9,Egg Curry / Mushroom Masala,4.1,493,344.0,368.1,411,422,3.85,419,8
+2025-11-07,Main Canteen,Breakfast,Friday,4,11,0,0,Regular,Rainy,20.9,Plain Dalia & Sprouts,1.9,846,430.0,342.9,378,423,15.75,384,6
+2025-11-07,Main Canteen,Lunch,Friday,4,11,0,0,Regular,Rainy,20.9,Chole Chawal & Salad,4.4,846,758.0,615.1,846,824,0.0,796,50
+2025-11-07,Main Canteen,Snacks,Friday,4,11,0,0,Regular,Rainy,20.9,Pav Bhaji,4.6,846,627.0,525.9,702,587,0.0,713,11
+2025-11-07,Main Canteen,Dinner,Friday,4,11,0,0,Regular,Rainy,20.9,Dal Tadka & Jeera Rice,3.7,846,416.0,414.0,512,517,1.75,488,24
+2025-11-08,Boys Hostel 1,Breakfast,Saturday,5,11,1,0,Regular,Cold,19.4,Masala Dosa & Sambar,4.7,597,445.0,350.3,355,398,15.05,359,4
+2025-11-08,Boys Hostel 1,Lunch,Saturday,5,11,1,0,Regular,Cold,19.4,Tinda Masala & Plain Dal,1.6,597,606.0,491.9,454,559,36.75,473,19
+2025-11-08,Boys Hostel 1,Snacks,Saturday,5,11,1,0,Regular,Cold,19.4,Pav Bhaji,4.6,597,296.0,288.0,312,308,0.0,321,9
+2025-11-08,Boys Hostel 1,Dinner,Saturday,5,11,1,0,Regular,Cold,19.4,Egg Curry / Mushroom Masala,4.1,597,480.0,500.9,518,548,10.5,517,1
+2025-11-08,Boys Hostel 2,Breakfast,Saturday,5,11,1,0,Regular,Cold,19.4,Masala Dosa & Sambar,4.7,453,255.0,237.9,236,283,16.45,235,1
+2025-11-08,Boys Hostel 2,Lunch,Saturday,5,11,1,0,Regular,Cold,19.4,Hyderabadi Veg Biryani & Raita,4.9,453,459.0,380.0,413,416,1.05,428,15
+2025-11-08,Boys Hostel 2,Snacks,Saturday,5,11,1,0,Regular,Cold,19.4,Aloo Tikki Chaat,4.2,453,264.0,221.9,244,241,0.0,250,6
+2025-11-08,Boys Hostel 2,Dinner,Saturday,5,11,1,0,Regular,Cold,19.4,Kadhai Paneer & Roti,4.6,453,369.0,356.1,387,412,8.75,387,0
+2025-11-08,Girls Hostel 1,Breakfast,Saturday,5,11,1,0,Regular,Cold,19.4,Bread Omelette / Toast,3.5,509,327.0,312.7,314,371,19.95,301,13
+2025-11-08,Girls Hostel 1,Lunch,Saturday,5,11,1,0,Regular,Cold,19.4,Dal Makhani & Jeera Rice,4.3,509,478.0,428.3,470,472,0.7,453,17
+2025-11-08,Girls Hostel 1,Snacks,Saturday,5,11,1,0,Regular,Cold,19.4,Samosa & Masala Chai,4.7,509,274.0,275.6,318,308,0.0,319,1
+2025-11-08,Girls Hostel 1,Dinner,Saturday,5,11,1,0,Regular,Cold,19.4,Egg Curry / Mushroom Masala,4.1,509,411.0,367.1,410,436,9.1,407,3
+2025-11-08,Main Canteen,Breakfast,Saturday,5,11,1,0,Regular,Cold,19.4,Chole Bhature,4.8,849,378.0,333.3,263,424,56.35,274,11
+2025-11-08,Main Canteen,Lunch,Saturday,5,11,1,0,Regular,Cold,19.4,Kadhi Pakora & Rice,3.8,849,846.0,640.9,534,827,102.55,545,11
+2025-11-08,Main Canteen,Snacks,Saturday,5,11,1,0,Regular,Cold,19.4,Pav Bhaji,4.6,849,702.0,533.6,507,590,29.05,455,52
+2025-11-08,Main Canteen,Dinner,Saturday,5,11,1,0,Regular,Cold,19.4,Simple Khichdi & Kadhi,2.0,849,512.0,418.1,285,519,81.9,327,42
+2025-11-09,Boys Hostel 1,Breakfast,Sunday,6,11,1,0,Regular,Sunny,25.1,Bread Omelette / Toast,3.5,599,355.0,356.1,285,399,39.9,292,7
+2025-11-09,Boys Hostel 1,Lunch,Sunday,6,11,1,0,Regular,Sunny,25.1,Dal Makhani & Jeera Rice,4.3,599,454.0,475.3,505,561,19.6,486,19
+2025-11-09,Boys Hostel 1,Snacks,Sunday,6,11,1,0,Regular,Sunny,25.1,Bread Pakora & Chutney,4.0,599,312.0,289.0,265,309,15.4,267,2
+2025-11-09,Boys Hostel 1,Dinner,Sunday,6,11,1,0,Regular,Sunny,25.1,Egg Curry / Mushroom Masala,4.1,599,518.0,494.0,467,549,28.7,485,18
+2025-11-09,Boys Hostel 2,Breakfast,Sunday,6,11,1,0,Regular,Sunny,25.1,Poha & Jalebi,4.1,448,236.0,243.7,204,280,26.6,205,1
+2025-11-09,Boys Hostel 2,Lunch,Sunday,6,11,1,0,Regular,Sunny,25.1,Dal Makhani & Jeera Rice,4.3,448,413.0,380.3,379,411,11.2,358,21
+2025-11-09,Boys Hostel 2,Snacks,Sunday,6,11,1,0,Regular,Sunny,25.1,Aloo Tikki Chaat,4.2,448,244.0,222.7,207,238,10.85,205,2
+2025-11-09,Boys Hostel 2,Dinner,Sunday,6,11,1,0,Regular,Sunny,25.1,Mix Veg & Dal Fry,3.1,448,387.0,352.1,332,407,26.25,328,4
+2025-11-09,Girls Hostel 1,Breakfast,Sunday,6,11,1,0,Regular,Sunny,25.1,Chole Bhature,4.8,511,314.0,309.1,302,373,24.85,302,0
+2025-11-09,Girls Hostel 1,Lunch,Sunday,6,11,1,0,Regular,Sunny,25.1,Aloo Gobi & Dal Fry,3.2,511,470.0,428.9,412,474,21.7,405,7
+2025-11-09,Girls Hostel 1,Snacks,Sunday,6,11,1,0,Regular,Sunny,25.1,Bread Pakora & Chutney,4.0,511,318.0,280.3,287,309,7.7,277,10
+2025-11-09,Girls Hostel 1,Dinner,Sunday,6,11,1,0,Regular,Sunny,25.1,Paneer Butter Masala & Naan,4.9,511,410.0,375.4,411,437,9.1,396,15
+2025-11-09,Main Canteen,Breakfast,Sunday,6,11,1,0,Regular,Sunny,25.1,Aloo Paratha & Curd,4.6,859,263.0,339.4,220,429,73.15,215,5
+2025-11-09,Main Canteen,Lunch,Sunday,6,11,1,0,Regular,Sunny,25.1,Kadhi Pakora & Rice,3.8,859,534.0,645.4,481,836,124.25,459,22
+2025-11-09,Main Canteen,Snacks,Sunday,6,11,1,0,Regular,Sunny,25.1,Pav Bhaji,4.6,859,507.0,543.7,412,596,64.4,399,13
+2025-11-09,Main Canteen,Dinner,Sunday,6,11,1,0,Regular,Sunny,25.1,Egg Curry / Mushroom Masala,4.1,859,285.0,410.1,297,525,79.8,266,31
+2025-11-10,Boys Hostel 1,Breakfast,Monday,0,11,0,0,Regular,Cloudy,24.8,Poha & Jalebi,4.1,592,285.0,350.3,365,395,10.5,363,2
+2025-11-10,Boys Hostel 1,Lunch,Monday,0,11,0,0,Regular,Cloudy,24.8,Chole Chawal & Salad,4.4,592,505.0,482.7,580,555,0.0,577,3
+2025-11-10,Boys Hostel 1,Snacks,Monday,0,11,0,0,Regular,Cloudy,24.8,Biscuits & Tea,2.5,592,265.0,287.0,269,305,12.6,270,1
+2025-11-10,Boys Hostel 1,Dinner,Monday,0,11,0,0,Regular,Cloudy,24.8,Egg Curry / Mushroom Masala,4.1,592,467.0,489.4,524,543,6.65,518,6
+2025-11-10,Boys Hostel 2,Breakfast,Monday,0,11,0,0,Regular,Cloudy,24.8,Poha & Jalebi,4.1,445,204.0,243.4,268,278,3.5,252,16
+2025-11-10,Boys Hostel 2,Lunch,Monday,0,11,0,0,Regular,Cloudy,24.8,Tinda Masala & Plain Dal,1.6,445,379.0,384.4,311,409,34.3,335,24
+2025-11-10,Boys Hostel 2,Snacks,Monday,0,11,0,0,Regular,Cloudy,24.8,Bread Pakora & Chutney,4.0,445,207.0,221.9,226,237,3.85,224,2
+2025-11-10,Boys Hostel 2,Dinner,Monday,0,11,0,0,Regular,Cloudy,24.8,Dal Tadka & Jeera Rice,3.7,445,332.0,348.1,365,404,13.65,369,4
+2025-11-10,Girls Hostel 1,Breakfast,Monday,0,11,0,0,Regular,Cloudy,24.8,Upma & Banana,2.4,511,302.0,310.7,309,373,22.4,295,14
+2025-11-10,Girls Hostel 1,Lunch,Monday,0,11,0,0,Regular,Cloudy,24.8,Dal Makhani & Jeera Rice,4.3,511,412.0,426.0,453,474,7.35,466,13
+2025-11-10,Girls Hostel 1,Snacks,Monday,0,11,0,0,Regular,Cloudy,24.8,Boiled Chana Chaat,2.1,511,287.0,277.1,282,309,9.45,267,15
+2025-11-10,Girls Hostel 1,Dinner,Monday,0,11,0,0,Regular,Cloudy,24.8,Soyabean Curry & Roti,2.3,511,411.0,374.1,385,437,18.2,360,25
+2025-11-10,Main Canteen,Breakfast,Monday,0,11,0,0,Regular,Cloudy,24.8,Upma & Banana,2.4,861,220.0,340.4,331,430,34.65,343,12
+2025-11-10,Main Canteen,Lunch,Monday,0,11,0,0,Regular,Cloudy,24.8,Lauki Sabzi & Tawa Roti,1.8,861,481.0,647.4,627,838,73.85,604,23
+2025-11-10,Main Canteen,Snacks,Monday,0,11,0,0,Regular,Cloudy,24.8,Biscuits & Tea,2.5,861,412.0,544.9,472,598,44.1,485,13
+2025-11-10,Main Canteen,Dinner,Monday,0,11,0,0,Regular,Cloudy,24.8,Dal Tadka & Jeera Rice,3.7,861,297.0,407.7,460,527,23.45,443,17
+2025-11-11,Boys Hostel 1,Breakfast,Tuesday,1,11,0,0,Regular,Rainy,22.9,Masala Dosa & Sambar,4.7,595,365.0,346.6,401,397,0.0,417,16
+2025-11-11,Boys Hostel 1,Lunch,Tuesday,1,11,0,0,Regular,Rainy,22.9,Rajma Chawal & Papad,4.6,595,580.0,504.7,595,557,0.0,586,9
+2025-11-11,Boys Hostel 1,Snacks,Tuesday,1,11,0,0,Regular,Rainy,22.9,Boiled Chana Chaat,2.1,595,269.0,283.6,299,307,2.8,288,11
+2025-11-11,Boys Hostel 1,Dinner,Tuesday,1,11,0,0,Regular,Rainy,22.9,Mix Veg & Dal Fry,3.1,595,524.0,492.1,537,546,3.15,508,29
+2025-11-11,Boys Hostel 2,Breakfast,Tuesday,1,11,0,0,Regular,Rainy,22.9,Chole Bhature,4.8,459,268.0,243.7,298,287,0.0,300,2
+2025-11-11,Boys Hostel 2,Lunch,Tuesday,1,11,0,0,Regular,Rainy,22.9,Lauki Sabzi & Tawa Roti,1.8,459,311.0,373.1,325,422,33.95,357,32
+2025-11-11,Boys Hostel 2,Snacks,Tuesday,1,11,0,0,Regular,Rainy,22.9,Veg Maggi & Cold Coffee,4.5,459,226.0,223.3,269,244,0.0,272,3
+2025-11-11,Boys Hostel 2,Dinner,Tuesday,1,11,0,0,Regular,Rainy,22.9,Mix Veg & Dal Fry,3.1,459,365.0,352.1,388,417,10.15,387,1
+2025-11-11,Girls Hostel 1,Breakfast,Tuesday,1,11,0,0,Regular,Rainy,22.9,Aloo Paratha & Curd,4.6,500,309.0,309.3,384,365,0.0,359,25
+2025-11-11,Girls Hostel 1,Lunch,Tuesday,1,11,0,0,Regular,Rainy,22.9,Chole Chawal & Salad,4.4,500,453.0,424.6,471,464,0.0,479,8
+2025-11-11,Girls Hostel 1,Snacks,Tuesday,1,11,0,0,Regular,Rainy,22.9,Aloo Tikki Chaat,4.2,500,282.0,280.6,359,302,0.0,333,26
+2025-11-11,Girls Hostel 1,Dinner,Tuesday,1,11,0,0,Regular,Rainy,22.9,Dal Tadka & Jeera Rice,3.7,500,385.0,378.7,412,428,5.6,410,2
+2025-11-11,Main Canteen,Breakfast,Tuesday,1,11,0,0,Regular,Rainy,22.9,Masala Dosa & Sambar,4.7,861,331.0,344.7,444,430,0.0,450,6
+2025-11-11,Main Canteen,Lunch,Tuesday,1,11,0,0,Regular,Rainy,22.9,Dal Makhani & Jeera Rice,4.3,861,627.0,650.3,827,838,3.85,824,3
+2025-11-11,Main Canteen,Snacks,Tuesday,1,11,0,0,Regular,Rainy,22.9,Biscuits & Tea,2.5,861,472.0,545.6,544,598,18.9,560,16
+2025-11-11,Main Canteen,Dinner,Tuesday,1,11,0,0,Regular,Rainy,22.9,Mix Veg & Dal Fry,3.1,861,460.0,399.3,497,527,10.5,465,32
+2025-11-12,Boys Hostel 1,Breakfast,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Idli Vada & Chutney,3.9,606,401.0,358.4,392,404,4.2,390,2
+2025-11-12,Boys Hostel 1,Lunch,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Chole Chawal & Salad,4.4,606,595.0,527.7,592,568,0.0,597,5
+2025-11-12,Boys Hostel 1,Snacks,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Bread Pakora & Chutney,4.0,606,299.0,284.9,283,312,10.15,306,23
+2025-11-12,Boys Hostel 1,Dinner,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Dal Tadka & Jeera Rice,3.7,606,537.0,505.9,537,556,6.65,523,14
+2025-11-12,Boys Hostel 2,Breakfast,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Plain Dalia & Sprouts,1.9,447,298.0,249.1,223,279,19.6,244,21
+2025-11-12,Boys Hostel 2,Lunch,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Kadhi Pakora & Rice,3.8,447,325.0,360.7,373,411,13.3,378,5
+2025-11-12,Boys Hostel 2,Snacks,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Samosa & Masala Chai,4.7,447,269.0,229.1,251,238,0.0,254,3
+2025-11-12,Boys Hostel 2,Dinner,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Paneer Butter Masala & Naan,4.9,447,388.0,360.7,390,406,5.6,421,31
+2025-11-12,Girls Hostel 1,Breakfast,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Idli Vada & Chutney,3.9,493,384.0,318.7,365,359,0.0,364,1
+2025-11-12,Girls Hostel 1,Lunch,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Aloo Gobi & Dal Fry,3.2,493,471.0,440.4,424,457,11.55,432,8
+2025-11-12,Girls Hostel 1,Snacks,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Aloo Tikki Chaat,4.2,493,359.0,295.6,320,298,0.0,306,14
+2025-11-12,Girls Hostel 1,Dinner,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Mix Veg & Dal Fry,3.1,493,412.0,382.6,395,422,9.45,384,11
+2025-11-12,Main Canteen,Breakfast,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Chole Bhature,4.8,860,444.0,350.9,461,430,0.0,452,9
+2025-11-12,Main Canteen,Lunch,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Aloo Gobi & Dal Fry,3.2,860,827.0,665.1,758,837,27.65,788,30
+2025-11-12,Main Canteen,Snacks,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Veg Maggi & Cold Coffee,4.5,860,544.0,544.9,659,597,0.0,659,0
+2025-11-12,Main Canteen,Dinner,Wednesday,2,11,0,0,Regular,Cloudy,22.7,Kadhai Paneer & Roti,4.6,860,497.0,409.3,541,526,0.0,530,11
+2025-11-13,Boys Hostel 1,Breakfast,Thursday,3,11,0,0,Regular,Sunny,31.3,Plain Dalia & Sprouts,1.9,594,392.0,367.3,333,396,22.05,321,12
+2025-11-13,Boys Hostel 1,Lunch,Thursday,3,11,0,0,Regular,Sunny,31.3,Kadhi Pakora & Rice,3.8,594,592.0,556.7,504,556,18.2,523,19
+2025-11-13,Boys Hostel 1,Snacks,Thursday,3,11,0,0,Regular,Sunny,31.3,Veg Maggi & Cold Coffee,4.5,594,283.0,288.4,291,306,5.25,303,12
+2025-11-13,Boys Hostel 1,Dinner,Thursday,3,11,0,0,Regular,Sunny,31.3,Dal Tadka & Jeera Rice,3.7,594,537.0,517.7,514,545,10.85,499,15
+2025-11-13,Boys Hostel 2,Breakfast,Thursday,3,11,0,0,Regular,Sunny,31.3,Idli Vada & Chutney,3.9,458,223.0,247.6,260,286,9.1,255,5
+2025-11-13,Boys Hostel 2,Lunch,Thursday,3,11,0,0,Regular,Sunny,31.3,Lauki Sabzi & Tawa Roti,1.8,458,373.0,367.9,314,421,37.45,336,22
+2025-11-13,Boys Hostel 2,Snacks,Thursday,3,11,0,0,Regular,Sunny,31.3,Aloo Tikki Chaat,4.2,458,251.0,237.1,241,244,1.05,234,7
+2025-11-13,Boys Hostel 2,Dinner,Thursday,3,11,0,0,Regular,Sunny,31.3,Paneer Butter Masala & Naan,4.9,458,390.0,365.4,418,416,0.0,416,2
+2025-11-13,Girls Hostel 1,Breakfast,Thursday,3,11,0,0,Regular,Sunny,31.3,Chole Bhature,4.8,501,365.0,328.4,359,365,2.1,381,22
+2025-11-13,Girls Hostel 1,Lunch,Thursday,3,11,0,0,Regular,Sunny,31.3,Chole Chawal & Salad,4.4,501,424.0,448.0,446,465,6.65,451,5
+2025-11-13,Girls Hostel 1,Snacks,Thursday,3,11,0,0,Regular,Sunny,31.3,Boiled Chana Chaat,2.1,501,320.0,305.4,271,303,11.2,258,13
+2025-11-13,Girls Hostel 1,Dinner,Thursday,3,11,0,0,Regular,Sunny,31.3,Soyabean Curry & Roti,2.3,501,395.0,395.4,356,429,25.55,349,7
+2025-11-13,Main Canteen,Breakfast,Thursday,3,11,0,0,Regular,Sunny,31.3,Masala Dosa & Sambar,4.7,851,461.0,361.0,448,425,0.0,456,8
+2025-11-13,Main Canteen,Lunch,Thursday,3,11,0,0,Regular,Sunny,31.3,Rajma Chawal & Papad,4.6,851,758.0,690.1,823,828,1.75,812,11
+2025-11-13,Main Canteen,Snacks,Thursday,3,11,0,0,Regular,Sunny,31.3,Bread Pakora & Chutney,4.0,851,659.0,560.4,559,591,11.2,581,22
+2025-11-13,Main Canteen,Dinner,Thursday,3,11,0,0,Regular,Sunny,31.3,Dal Tadka & Jeera Rice,3.7,851,541.0,429.7,502,520,6.3,485,17
+2025-11-14,Boys Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Sunny,22.9,Upma & Banana,2.4,601,333.0,368.0,353,401,16.8,330,23
+2025-11-14,Boys Hostel 1,Lunch,Friday,4,11,0,0,Regular,Sunny,22.9,Rajma Chawal & Papad,4.6,601,504.0,548.0,548,563,5.25,574,26
+2025-11-14,Boys Hostel 1,Snacks,Friday,4,11,0,0,Regular,Sunny,22.9,Aloo Tikki Chaat,4.2,601,291.0,287.9,282,310,9.8,294,12
+2025-11-14,Boys Hostel 1,Dinner,Friday,4,11,0,0,Regular,Sunny,22.9,Mix Veg & Dal Fry,3.1,601,514.0,511.0,456,551,33.25,482,26
+2025-11-14,Boys Hostel 2,Breakfast,Friday,4,11,0,0,Regular,Sunny,22.9,Idli Vada & Chutney,3.9,459,260.0,249.1,273,287,4.9,265,8
+2025-11-14,Boys Hostel 2,Lunch,Friday,4,11,0,0,Regular,Sunny,22.9,Chole Chawal & Salad,4.4,459,314.0,367.7,403,422,6.65,391,12
+2025-11-14,Boys Hostel 2,Snacks,Friday,4,11,0,0,Regular,Sunny,22.9,Veg Maggi & Cold Coffee,4.5,459,241.0,243.1,243,244,0.35,239,4
+2025-11-14,Boys Hostel 2,Dinner,Friday,4,11,0,0,Regular,Sunny,22.9,Paneer Butter Masala & Naan,4.9,459,418.0,378.4,435,417,0.0,418,17
+2025-11-14,Girls Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Sunny,22.9,Upma & Banana,2.4,496,359.0,337.1,320,362,14.7,312,8
+2025-11-14,Girls Hostel 1,Lunch,Friday,4,11,0,0,Regular,Sunny,22.9,Aloo Gobi & Dal Fry,3.2,496,446.0,450.6,417,460,15.05,418,1
+2025-11-14,Girls Hostel 1,Snacks,Friday,4,11,0,0,Regular,Sunny,22.9,Bread Pakora & Chutney,4.0,496,271.0,301.6,284,300,5.6,286,2
+2025-11-14,Girls Hostel 1,Dinner,Friday,4,11,0,0,Regular,Sunny,22.9,Soyabean Curry & Roti,2.3,496,356.0,397.1,320,425,36.75,351,31
+2025-11-14,Main Canteen,Breakfast,Friday,4,11,0,0,Regular,Sunny,22.9,Poha & Jalebi,4.1,851,448.0,363.6,411,425,4.9,406,5
+2025-11-14,Main Canteen,Lunch,Friday,4,11,0,0,Regular,Sunny,22.9,Dal Makhani & Jeera Rice,4.3,851,823.0,699.4,810,828,6.3,807,3
+2025-11-14,Main Canteen,Snacks,Friday,4,11,0,0,Regular,Sunny,22.9,Biscuits & Tea,2.5,851,559.0,550.7,490,591,35.35,500,10
+2025-11-14,Main Canteen,Dinner,Friday,4,11,0,0,Regular,Sunny,22.9,Soyabean Curry & Roti,2.3,851,502.0,442.0,443,520,26.95,440,3
+2025-11-15,Boys Hostel 1,Breakfast,Saturday,5,11,1,0,Regular,Sunny,28.3,Chole Bhature,4.8,596,353.0,354.9,346,397,17.85,335,11
+2025-11-15,Boys Hostel 1,Lunch,Saturday,5,11,1,0,Regular,Sunny,28.3,Rajma Chawal & Papad,4.6,596,,539.7,519,558,13.65,516,3
+2025-11-15,Boys Hostel 1,Snacks,Saturday,5,11,1,0,Regular,Sunny,28.3,Aloo Tikki Chaat,4.2,596,282.0,285.9,273,307,11.9,271,2
+2025-11-15,Boys Hostel 1,Dinner,Saturday,5,11,1,0,Regular,Sunny,28.3,Egg Curry / Mushroom Masala,4.1,596,456.0,507.6,478,547,24.15,478,0
+2025-11-15,Boys Hostel 2,Breakfast,Saturday,5,11,1,0,Regular,Sunny,28.3,Bread Omelette / Toast,3.5,450,273.0,251.7,219,281,21.7,215,4
+2025-11-15,Boys Hostel 2,Lunch,Saturday,5,11,1,0,Regular,Sunny,28.3,Hyderabadi Veg Biryani & Raita,4.9,450,403.0,359.7,391,413,7.7,407,16
+2025-11-15,Boys Hostel 2,Snacks,Saturday,5,11,1,0,Regular,Sunny,28.3,Samosa & Masala Chai,4.7,450,243.0,240.1,227,239,4.2,218,9
+2025-11-15,Boys Hostel 2,Dinner,Saturday,5,11,1,0,Regular,Sunny,28.3,Egg Curry / Mushroom Masala,4.1,450,435.0,387.9,381,409,9.8,384,3
+2025-11-15,Girls Hostel 1,Breakfast,Saturday,5,11,1,0,Regular,Sunny,28.3,Chole Bhature,4.8,508,320.0,336.1,313,370,19.95,314,1
+2025-11-15,Girls Hostel 1,Lunch,Saturday,5,11,1,0,Regular,Sunny,28.3,Aloo Gobi & Dal Fry,3.2,508,417.0,441.9,392,471,27.65,391,1
+2025-11-15,Girls Hostel 1,Snacks,Saturday,5,11,1,0,Regular,Sunny,28.3,Aloo Tikki Chaat,4.2,508,284.0,303.0,285,307,7.7,283,2
+2025-11-15,Girls Hostel 1,Dinner,Saturday,5,11,1,0,Regular,Sunny,28.3,Paneer Butter Masala & Naan,4.9,508,320.0,384.1,407,435,9.8,386,21
+2025-11-15,Main Canteen,Breakfast,Saturday,5,11,1,0,Regular,Sunny,28.3,Masala Dosa & Sambar,4.7,860,411.0,368.3,285,430,50.75,279,6
+2025-11-15,Main Canteen,Lunch,Saturday,5,11,1,0,Regular,Sunny,28.3,Rajma Chawal & Papad,4.6,860,810.0,694.3,536,837,105.35,532,4
+2025-11-15,Main Canteen,Snacks,Saturday,5,11,1,0,Regular,Sunny,28.3,Samosa & Masala Chai,4.7,860,490.0,520.4,416,597,63.35,411,5
+2025-11-15,Main Canteen,Dinner,Saturday,5,11,1,0,Regular,Sunny,28.3,Kadhai Paneer & Roti,4.6,860,443.0,432.1,333,526,67.55,323,10
+2025-11-16,Boys Hostel 1,Breakfast,Sunday,6,11,1,0,Regular,Cloudy,24.0,Masala Dosa & Sambar,4.7,609,346.0,353.6,315,406,31.85,342,27
+2025-11-16,Boys Hostel 1,Lunch,Sunday,6,11,1,0,Regular,Cloudy,24.0,Chole Chawal & Salad,4.4,609,519.0,549.0,513,570,19.95,544,31
+2025-11-16,Boys Hostel 1,Snacks,Sunday,6,11,1,0,Regular,Cloudy,24.0,Veg Maggi & Cold Coffee,4.5,609,273.0,280.3,293,314,7.35,283,10
+2025-11-16,Boys Hostel 1,Dinner,Sunday,6,11,1,0,Regular,Cloudy,24.0,Paneer Butter Masala & Naan,4.9,609,478.0,501.9,530,559,10.15,561,31
+2025-11-16,Boys Hostel 2,Breakfast,Sunday,6,11,1,0,Regular,Cloudy,24.0,Idli Vada & Chutney,3.9,458,219.0,249.3,203,286,29.05,217,14
+2025-11-16,Boys Hostel 2,Lunch,Sunday,6,11,1,0,Regular,Cloudy,24.0,Hyderabadi Veg Biryani & Raita,4.9,458,391.0,356.6,434,421,0.0,417,17
+2025-11-16,Boys Hostel 2,Snacks,Sunday,6,11,1,0,Regular,Cloudy,24.0,Aloo Tikki Chaat,4.2,458,227.0,237.7,214,244,10.5,218,4
+2025-11-16,Boys Hostel 2,Dinner,Sunday,6,11,1,0,Regular,Cloudy,24.0,Egg Curry / Mushroom Masala,4.1,458,381.0,387.0,395,416,7.35,395,0
+2025-11-16,Girls Hostel 1,Breakfast,Sunday,6,11,1,0,Regular,Cloudy,24.0,Plain Dalia & Sprouts,1.9,503,313.0,336.0,243,367,43.4,267,24
+2025-11-16,Girls Hostel 1,Lunch,Sunday,6,11,1,0,Regular,Cloudy,24.0,Chole Chawal & Salad,4.4,503,392.0,430.7,430,467,12.95,442,12
+2025-11-16,Girls Hostel 1,Snacks,Sunday,6,11,1,0,Regular,Cloudy,24.0,Samosa & Masala Chai,4.7,503,285.0,298.3,306,304,0.0,303,3
+2025-11-16,Girls Hostel 1,Dinner,Sunday,6,11,1,0,Regular,Cloudy,24.0,Soyabean Curry & Roti,2.3,503,407.0,383.7,358,431,25.55,346,12
+2025-11-16,Main Canteen,Breakfast,Sunday,6,11,1,0,Regular,Cloudy,24.0,Chole Bhature,4.8,845,285.0,371.4,240,422,63.7,263,23
+2025-11-16,Main Canteen,Lunch,Sunday,6,11,1,0,Regular,Cloudy,24.0,Tinda Masala & Plain Dal,1.6,845,536.0,694.6,439,823,134.4,441,2
+2025-11-16,Main Canteen,Snacks,Sunday,6,11,1,0,Regular,Cloudy,24.0,Bread Pakora & Chutney,4.0,845,416.0,507.4,337,587,87.5,386,49
+2025-11-16,Main Canteen,Dinner,Sunday,6,11,1,0,Regular,Cloudy,24.0,Paneer Butter Masala & Naan,4.9,845,333.0,439.0,310,517,72.45,353,43
+2025-11-17,Boys Hostel 1,Breakfast,Monday,0,11,0,0,Regular,Cloudy,22.9,Masala Dosa & Sambar,4.7,603,315.0,357.9,415,402,0.0,405,10
+2025-11-17,Boys Hostel 1,Lunch,Monday,0,11,0,0,Regular,Cloudy,22.9,Kadhi Pakora & Rice,3.8,603,513.0,550.1,542,565,8.05,539,3
+2025-11-17,Boys Hostel 1,Snacks,Monday,0,11,0,0,Regular,Cloudy,22.9,Veg Maggi & Cold Coffee,4.5,603,293.0,284.3,311,311,0.0,323,12
+2025-11-17,Boys Hostel 1,Dinner,Monday,0,11,0,0,Regular,Cloudy,22.9,Soyabean Curry & Roti,2.3,603,530.0,510.9,470,553,29.05,478,8
+2025-11-17,Boys Hostel 2,Breakfast,Monday,0,11,0,0,Regular,Cloudy,22.9,Upma & Banana,2.4,450,203.0,249.1,228,281,18.55,227,1
+2025-11-17,Boys Hostel 2,Lunch,Monday,0,11,0,0,Regular,Cloudy,22.9,Rajma Chawal & Papad,4.6,450,434.0,364.4,432,413,0.0,429,3
+2025-11-17,Boys Hostel 2,Snacks,Monday,0,11,0,0,Regular,Cloudy,22.9,Biscuits & Tea,2.5,450,214.0,238.7,211,239,9.8,206,5
+2025-11-17,Boys Hostel 2,Dinner,Monday,0,11,0,0,Regular,Cloudy,22.9,Soyabean Curry & Roti,2.3,450,395.0,396.0,358,409,17.85,343,15
+2025-11-17,Girls Hostel 1,Breakfast,Monday,0,11,0,0,Regular,Cloudy,22.9,Idli Vada & Chutney,3.9,503,243.0,327.6,355,367,4.2,355,0
+2025-11-17,Girls Hostel 1,Lunch,Monday,0,11,0,0,Regular,Cloudy,22.9,Lauki Sabzi & Tawa Roti,1.8,503,430.0,433.3,401,467,23.1,377,24
+2025-11-17,Girls Hostel 1,Snacks,Monday,0,11,0,0,Regular,Cloudy,22.9,Biscuits & Tea,2.5,503,306.0,301.0,278,304,9.1,267,11
+2025-11-17,Girls Hostel 1,Dinner,Monday,0,11,0,0,Regular,Cloudy,22.9,Soyabean Curry & Roti,2.3,503,358.0,376.1,360,431,24.85,355,5
+2025-11-17,Main Canteen,Breakfast,Monday,0,11,0,0,Regular,Cloudy,22.9,Plain Dalia & Sprouts,1.9,859,240.0,374.3,340,429,31.15,337,3
+2025-11-17,Main Canteen,Lunch,Monday,0,11,0,0,Regular,Cloudy,22.9,Kadhi Pakora & Rice,3.8,859,439.0,688.6,744,836,32.2,741,3
+2025-11-17,Main Canteen,Snacks,Monday,0,11,0,0,Regular,Cloudy,22.9,Aloo Tikki Chaat,4.2,859,337.0,496.7,576,596,7.0,566,10
+2025-11-17,Main Canteen,Dinner,Monday,0,11,0,0,Regular,Cloudy,22.9,Paneer Butter Masala & Naan,4.9,859,310.0,440.9,484,525,14.35,509,25
+2025-11-18,Boys Hostel 1,Breakfast,Tuesday,1,11,0,0,Regular,Cold,17.9,Upma & Banana,2.4,592,415.0,365.0,343,395,18.2,348,5
+2025-11-18,Boys Hostel 1,Lunch,Tuesday,1,11,0,0,Regular,Cold,17.9,Chole Chawal & Salad,4.4,592,542.0,544.7,571,555,0.0,609,38
+2025-11-18,Boys Hostel 1,Snacks,Tuesday,1,11,0,0,Regular,Cold,17.9,Veg Maggi & Cold Coffee,4.5,592,311.0,290.3,332,305,0.0,348,16
+2025-11-18,Boys Hostel 1,Dinner,Tuesday,1,11,0,0,Regular,Cold,17.9,Kadhai Paneer & Roti,4.6,592,470.0,503.1,582,543,0.0,594,12
+2025-11-18,Boys Hostel 2,Breakfast,Tuesday,1,11,0,0,Regular,Cold,17.9,Aloo Paratha & Curd,4.6,447,228.0,243.4,277,279,0.7,273,4
+2025-11-18,Boys Hostel 2,Lunch,Tuesday,1,11,0,0,Regular,Cold,17.9,Kadhi Pakora & Rice,3.8,447,432.0,381.7,400,411,3.85,400,0
+2025-11-18,Boys Hostel 2,Snacks,Tuesday,1,11,0,0,Regular,Cold,17.9,Boiled Chana Chaat,2.1,447,211.0,236.6,212,238,9.1,220,8
+2025-11-18,Boys Hostel 2,Dinner,Tuesday,1,11,0,0,Regular,Cold,17.9,Kadhai Paneer & Roti,4.6,447,358.0,395.0,424,406,0.0,423,1
+2025-11-18,Girls Hostel 1,Breakfast,Tuesday,1,11,0,0,Regular,Cold,17.9,Idli Vada & Chutney,3.9,495,355.0,334.1,387,361,0.0,373,14
+2025-11-18,Girls Hostel 1,Lunch,Tuesday,1,11,0,0,Regular,Cold,17.9,Aloo Gobi & Dal Fry,3.2,495,401.0,425.9,416,459,15.05,439,23
+2025-11-18,Girls Hostel 1,Snacks,Tuesday,1,11,0,0,Regular,Cold,17.9,Samosa & Masala Chai,4.7,495,278.0,300.4,317,299,0.0,341,24
+2025-11-18,Girls Hostel 1,Dinner,Tuesday,1,11,0,0,Regular,Cold,17.9,Kadhai Paneer & Roti,4.6,495,360.0,372.6,416,424,2.8,434,18
+2025-11-18,Main Canteen,Breakfast,Tuesday,1,11,0,0,Regular,Cold,17.9,Masala Dosa & Sambar,4.7,844,340.0,375.6,438,422,0.0,456,18
+2025-11-18,Main Canteen,Lunch,Tuesday,1,11,0,0,Regular,Cold,17.9,Aloo Gobi & Dal Fry,3.2,844,744.0,705.3,745,822,26.95,766,21
+2025-11-18,Main Canteen,Snacks,Tuesday,1,11,0,0,Regular,Cold,17.9,Pav Bhaji,4.6,844,576.0,511.6,723,586,0.0,673,50
+2025-11-18,Main Canteen,Dinner,Tuesday,1,11,0,0,Regular,Cold,17.9,Soyabean Curry & Roti,2.3,844,484.0,444.3,439,516,26.95,471,32
+2025-11-19,Boys Hostel 1,Breakfast,Wednesday,2,11,0,0,Regular,Sunny,27.0,Aloo Paratha & Curd,4.6,593,343.0,356.7,404,395,0.0,395,9
+2025-11-19,Boys Hostel 1,Lunch,Wednesday,2,11,0,0,Regular,Sunny,27.0,Tinda Masala & Plain Dal,1.6,593,571.0,541.3,442,556,39.9,450,8
+2025-11-19,Boys Hostel 1,Snacks,Wednesday,2,11,0,0,Regular,Sunny,27.0,Bread Pakora & Chutney,4.0,593,332.0,295.0,285,306,7.35,293,8
+2025-11-19,Boys Hostel 1,Dinner,Wednesday,2,11,0,0,Regular,Sunny,27.0,Egg Curry / Mushroom Masala,4.1,593,582.0,509.6,513,544,10.85,527,14
+2025-11-19,Boys Hostel 2,Breakfast,Wednesday,2,11,0,0,Regular,Sunny,27.0,Bread Omelette / Toast,3.5,443,277.0,240.4,245,277,11.2,255,10
+2025-11-19,Boys Hostel 2,Lunch,Wednesday,2,11,0,0,Regular,Sunny,27.0,Kadhi Pakora & Rice,3.8,443,400.0,392.4,365,407,14.7,377,12
+2025-11-19,Boys Hostel 2,Snacks,Wednesday,2,11,0,0,Regular,Sunny,27.0,Pav Bhaji,4.6,443,212.0,228.4,228,236,2.8,232,4
+2025-11-19,Boys Hostel 2,Dinner,Wednesday,2,11,0,0,Regular,Sunny,27.0,Soyabean Curry & Roti,2.3,443,424.0,400.1,367,402,12.25,343,24
+2025-11-19,Girls Hostel 1,Breakfast,Wednesday,2,11,0,0,Regular,Sunny,27.0,Plain Dalia & Sprouts,1.9,494,387.0,334.6,293,360,23.45,318,25
+2025-11-19,Girls Hostel 1,Lunch,Wednesday,2,11,0,0,Regular,Sunny,27.0,Chole Chawal & Salad,4.4,494,416.0,418.0,443,458,5.25,433,10
+2025-11-19,Girls Hostel 1,Snacks,Wednesday,2,11,0,0,Regular,Sunny,27.0,Veg Maggi & Cold Coffee,4.5,494,317.0,294.4,300,299,0.0,302,2
+2025-11-19,Girls Hostel 1,Dinner,Wednesday,2,11,0,0,Regular,Sunny,27.0,Dal Tadka & Jeera Rice,3.7,494,416.0,373.1,406,423,5.95,384,22
+2025-11-19,Main Canteen,Breakfast,Wednesday,2,11,0,0,Regular,Sunny,27.0,Plain Dalia & Sprouts,1.9,860,438.0,374.7,346,430,29.4,357,11
+2025-11-19,Main Canteen,Lunch,Wednesday,2,11,0,0,Regular,Sunny,27.0,Hyderabadi Veg Biryani & Raita,4.9,860,745.0,693.6,781,837,19.6,829,48
+2025-11-19,Main Canteen,Snacks,Wednesday,2,11,0,0,Regular,Sunny,27.0,Pav Bhaji,4.6,860,723.0,537.1,597,597,0.0,664,67
+2025-11-19,Main Canteen,Dinner,Wednesday,2,11,0,0,Regular,Sunny,27.0,Egg Curry / Mushroom Masala,4.1,860,439.0,436.0,508,526,6.3,483,25
+2025-11-20,Boys Hostel 1,Breakfast,Thursday,3,11,0,0,Regular,Sunny,25.7,Bread Omelette / Toast,3.5,610,404.0,358.4,373,407,11.9,369,4
+2025-11-20,Boys Hostel 1,Lunch,Thursday,3,11,0,0,Regular,Sunny,25.7,Kadhi Pakora & Rice,3.8,610,442.0,519.9,534,571,12.95,509,25
+2025-11-20,Boys Hostel 1,Snacks,Thursday,3,11,0,0,Regular,Sunny,25.7,Boiled Chana Chaat,2.1,610,285.0,295.3,255,314,20.65,265,10
+2025-11-20,Boys Hostel 1,Dinner,Thursday,3,11,0,0,Regular,Sunny,25.7,Egg Curry / Mushroom Masala,4.1,610,513.0,506.1,554,560,2.1,528,26
+2025-11-20,Boys Hostel 2,Breakfast,Thursday,3,11,0,0,Regular,Sunny,25.7,Bread Omelette / Toast,3.5,458,245.0,243.6,249,286,12.95,254,5
+2025-11-20,Boys Hostel 2,Lunch,Thursday,3,11,0,0,Regular,Sunny,25.7,Tinda Masala & Plain Dal,1.6,458,365.0,391.3,317,421,36.4,336,19
+2025-11-20,Boys Hostel 2,Snacks,Thursday,3,11,0,0,Regular,Sunny,25.7,Biscuits & Tea,2.5,458,228.0,225.1,203,244,14.35,203,0
+2025-11-20,Boys Hostel 2,Dinner,Thursday,3,11,0,0,Regular,Sunny,25.7,Egg Curry / Mushroom Masala,4.1,458,367.0,396.9,386,416,10.5,412,26
+2025-11-20,Girls Hostel 1,Breakfast,Thursday,3,11,0,0,Regular,Sunny,25.7,Plain Dalia & Sprouts,1.9,493,293.0,324.3,296,359,22.05,283,13
+2025-11-20,Girls Hostel 1,Lunch,Thursday,3,11,0,0,Regular,Sunny,25.7,Dal Makhani & Jeera Rice,4.3,493,443.0,420.7,431,457,9.1,431,0
+2025-11-20,Girls Hostel 1,Snacks,Thursday,3,11,0,0,Regular,Sunny,25.7,Samosa & Masala Chai,4.7,493,300.0,291.6,300,298,0.0,295,5
+2025-11-20,Girls Hostel 1,Dinner,Thursday,3,11,0,0,Regular,Sunny,25.7,Mix Veg & Dal Fry,3.1,493,406.0,374.7,365,422,19.95,372,7
+2025-11-20,Main Canteen,Breakfast,Thursday,3,11,0,0,Regular,Sunny,25.7,Aloo Paratha & Curd,4.6,855,346.0,358.3,404,427,8.05,416,12
+2025-11-20,Main Canteen,Lunch,Thursday,3,11,0,0,Regular,Sunny,25.7,Aloo Gobi & Dal Fry,3.2,855,781.0,696.9,724,832,37.8,737,13
+2025-11-20,Main Canteen,Snacks,Thursday,3,11,0,0,Regular,Sunny,25.7,Pav Bhaji,4.6,855,597.0,528.3,653,594,0.0,635,18
+2025-11-20,Main Canteen,Dinner,Thursday,3,11,0,0,Regular,Sunny,25.7,Dal Tadka & Jeera Rice,3.7,855,508.0,431.3,498,523,8.75,476,22
+2025-11-21,Boys Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Sunny,29.2,Aloo Paratha & Curd,4.6,600,373.0,364.1,412,400,0.0,407,5
+2025-11-21,Boys Hostel 1,Lunch,Friday,4,11,0,0,Regular,Sunny,29.2,Tinda Masala & Plain Dal,1.6,600,534.0,524.1,435,562,44.45,443,8
+2025-11-21,Boys Hostel 1,Snacks,Friday,4,11,0,0,Regular,Sunny,29.2,Pav Bhaji,4.6,600,255.0,290.1,307,309,0.7,298,9
+2025-11-21,Boys Hostel 1,Dinner,Friday,4,11,0,0,Regular,Sunny,29.2,Soyabean Curry & Roti,2.3,600,554.0,511.9,449,550,35.35,463,14
+2025-11-21,Boys Hostel 2,Breakfast,Friday,4,11,0,0,Regular,Sunny,29.2,Plain Dalia & Sprouts,1.9,445,249.0,242.0,231,278,16.45,221,10
+2025-11-21,Boys Hostel 2,Lunch,Friday,4,11,0,0,Regular,Sunny,29.2,Lauki Sabzi & Tawa Roti,1.8,445,317.0,391.7,320,409,31.15,323,3
+2025-11-21,Boys Hostel 2,Snacks,Friday,4,11,0,0,Regular,Sunny,29.2,Biscuits & Tea,2.5,445,203.0,219.7,201,237,12.6,197,4
+2025-11-21,Boys Hostel 2,Dinner,Friday,4,11,0,0,Regular,Sunny,,Egg Curry / Mushroom Masala,4.1,445,386.0,392.3,418,404,0.0,407,11
+2025-11-21,Girls Hostel 1,Breakfast,Friday,4,11,0,0,Regular,Sunny,29.2,Bread Omelette / Toast,3.5,507,296.0,315.3,329,370,14.35,324,5
+2025-11-21,Girls Hostel 1,Lunch,Friday,4,11,0,0,Regular,Sunny,29.2,Aloo Gobi & Dal Fry,3.2,507,431.0,418.6,420,470,17.5,416,4
+2025-11-21,Girls Hostel 1,Snacks,Friday,4,11,0,0,Regular,Sunny,29.2,Boiled Chana Chaat,2.1,507,300.0,295.7,280,307,9.45,259,21
+2025-11-21,Girls Hostel 1,Dinner,Friday,4,11,0,0,Regular,Sunny,29.2,Mix Veg & Dal Fry,3.1,507,365.0,376.0,378,434,19.6,373,5
+2025-11-21,Main Canteen,Breakfast,Friday,4,11,0,0,Regular,Sunny,29.2,Aloo Paratha & Curd,4.6,844,404.0,352.0,397,422,8.75,421,24
+2025-11-21,Main Canteen,Lunch,Friday,4,11,0,0,Regular,Sunny,29.2,Dal Makhani & Jeera Rice,4.3,844,724.0,682.7,789,822,11.55,792,3
+2025-11-21,Main Canteen,Snacks,Friday,4,11,0,0,Regular,Sunny,29.2,Pav Bhaji,4.6,844,653.0,541.7,623,586,0.0,665,42
+2025-11-21,Main Canteen,Dinner,Friday,4,11,0,0,Regular,Sunny,29.2,Dal Tadka & Jeera Rice,3.7,844,498.0,430.7,459,516,19.95,470,11
+2025-11-22,Boys Hostel 1,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Aloo Paratha & Curd,4.6,604,412.0,372.6,323,403,28.0,334,11
+2025-11-22,Boys Hostel 1,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Hyderabadi Veg Biryani & Raita,4.9,604,435.0,508.0,517,566,17.15,495,22
+2025-11-22,Boys Hostel 1,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Samosa & Masala Chai,4.7,604,307.0,293.7,260,311,17.85,264,4
+2025-11-22,Boys Hostel 1,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Kadhai Paneer & Roti,4.6,604,449.0,510.9,467,554,30.45,453,14
+2025-11-22,Boys Hostel 2,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Masala Dosa & Sambar,4.7,443,231.0,236.0,193,277,29.4,197,4
+2025-11-22,Boys Hostel 2,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Hyderabadi Veg Biryani & Raita,4.9,443,320.0,379.9,352,407,19.25,363,11
+2025-11-22,Boys Hostel 2,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Pav Bhaji,4.6,443,201.0,213.7,184,236,18.2,188,4
+2025-11-22,Boys Hostel 2,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Paneer Butter Masala & Naan,4.9,443,418.0,389.9,327,402,26.25,363,36
+2025-11-22,Girls Hostel 1,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Idli Vada & Chutney,3.9,493,329.0,316.6,278,359,28.35,270,8
+2025-11-22,Girls Hostel 1,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Chole Chawal & Salad,4.4,493,420.0,419.0,355,457,35.7,374,19
+2025-11-22,Girls Hostel 1,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Pav Bhaji,4.6,493,280.0,295.1,270,298,9.8,263,7
+2025-11-22,Girls Hostel 1,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Paneer Butter Masala & Naan,4.9,493,378.0,384.3,369,422,18.55,372,3
+2025-11-22,Main Canteen,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Masala Dosa & Sambar,4.7,845,397.0,350.0,237,422,64.75,289,52
+2025-11-22,Main Canteen,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Rajma Chawal & Papad,4.6,845,789.0,679.7,466,823,124.95,457,9
+2025-11-22,Main Canteen,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Aloo Tikki Chaat,4.2,845,623.0,560.7,349,587,83.3,376,27
+2025-11-22,Main Canteen,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,27.9,Mix Veg & Dal Fry,3.1,845,459.0,433.0,263,517,88.9,315,52
+2025-11-23,Boys Hostel 1,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Idli Vada & Chutney,3.9,610,323.0,369.3,266,407,49.35,278,12
+2025-11-23,Boys Hostel 1,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Dal Makhani & Jeera Rice,4.3,610,517.0,507.7,460,571,38.85,445,15
+2025-11-23,Boys Hostel 1,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Samosa & Masala Chai,4.7,610,260.0,291.9,266,314,16.8,247,19
+2025-11-23,Boys Hostel 1,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Paneer Butter Masala & Naan,4.9,610,467.0,509.3,485,560,26.25,486,1
+2025-11-23,Boys Hostel 2,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Aloo Paratha & Curd,4.6,461,193.0,232.3,198,288,31.5,194,4
+2025-11-23,Boys Hostel 2,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Chole Chawal & Salad,4.4,461,352.0,374.3,333,423,31.5,338,5
+2025-11-23,Boys Hostel 2,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Aloo Tikki Chaat,4.2,461,184.0,207.6,194,245,17.85,186,8
+2025-11-23,Boys Hostel 2,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Paneer Butter Masala & Naan,4.9,461,327.0,382.1,345,419,25.9,333,12
+2025-11-23,Girls Hostel 1,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Chole Bhature,4.8,496,278.0,311.6,272,362,31.5,264,8
+2025-11-23,Girls Hostel 1,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Rajma Chawal & Papad,4.6,496,355.0,413.7,384,460,26.6,366,18
+2025-11-23,Girls Hostel 1,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Veg Maggi & Cold Coffee,4.5,496,270.0,293.0,248,300,18.2,247,1
+2025-11-23,Girls Hostel 1,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Simple Khichdi & Kadhi,2.0,496,369.0,378.9,308,425,40.95,299,9
+2025-11-23,Main Canteen,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Upma & Banana,2.4,847,237.0,343.1,171,423,88.2,199,28
+2025-11-23,Main Canteen,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Rajma Chawal & Papad,4.6,847,466.0,669.7,472,825,123.55,439,33
+2025-11-23,Main Canteen,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Bread Pakora & Chutney,4.0,847,349.0,551.1,299,588,101.15,353,54
+2025-11-23,Main Canteen,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,27.3,Paneer Butter Masala & Naan,4.9,847,263.0,423.0,263,518,89.25,269,6
+2025-11-24,Boys Hostel 1,Breakfast,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Idli Vada & Chutney,3.9,604,266.0,362.3,328,403,26.25,333,5
+2025-11-24,Boys Hostel 1,Lunch,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Chole Chawal & Salad,4.4,604,460.0,500.1,491,566,26.25,510,19
+2025-11-24,Boys Hostel 1,Snacks,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Samosa & Masala Chai,4.7,604,266.0,288.0,276,311,12.25,288,12
+2025-11-24,Boys Hostel 1,Dinner,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Kadhai Paneer & Roti,4.6,604,485.0,502.9,481,554,25.55,512,31
+2025-11-24,Boys Hostel 2,Breakfast,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Upma & Banana,2.4,448,198.0,231.6,200,280,28.0,199,1
+2025-11-24,Boys Hostel 2,Lunch,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Chole Chawal & Salad,4.4,448,333.0,359.9,354,411,19.95,362,8
+2025-11-24,Boys Hostel 2,Snacks,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Aloo Tikki Chaat,4.2,448,194.0,204.7,211,238,9.45,205,6
+2025-11-24,Boys Hostel 2,Dinner,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Dal Tadka & Jeera Rice,3.7,448,345.0,375.0,334,407,25.55,352,18
+2025-11-24,Girls Hostel 1,Breakfast,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Chole Bhature,4.8,502,272.0,315.7,328,366,13.3,328,0
+2025-11-24,Girls Hostel 1,Lunch,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Tinda Masala & Plain Dal,1.6,502,384.0,407.1,318,466,51.8,324,6
+2025-11-24,Girls Hostel 1,Snacks,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Pav Bhaji,4.6,502,248.0,284.7,279,304,8.75,286,7
+2025-11-24,Girls Hostel 1,Dinner,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Soyabean Curry & Roti,2.3,502,308.0,371.7,322,430,37.8,322,0
+2025-11-24,Main Canteen,Breakfast,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Chole Bhature,4.8,855,171.0,333.3,363,427,22.4,372,9
+2025-11-24,Main Canteen,Lunch,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Hyderabadi Veg Biryani & Raita,4.9,855,472.0,674.4,704,832,44.8,718,14
+2025-11-24,Main Canteen,Snacks,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Biscuits & Tea,2.5,855,299.0,545.7,428,594,58.1,396,32
+2025-11-24,Main Canteen,Dinner,Monday,0,11,0,0,Endterm_Exam,Sunny,29.6,Kadhai Paneer & Roti,4.6,855,263.0,416.3,419,523,36.4,443,24
+2025-11-25,Boys Hostel 1,Breakfast,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Poha & Jalebi,4.1,606,328.0,349.9,370,404,11.9,380,10
+2025-11-25,Boys Hostel 1,Lunch,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Kadhi Pakora & Rice,3.8,606,491.0,492.9,510,568,20.3,492,18
+2025-11-25,Boys Hostel 1,Snacks,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Pav Bhaji,4.6,606,276.0,283.0,300,312,4.2,322,22
+2025-11-25,Boys Hostel 1,Dinner,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Soyabean Curry & Roti,2.3,606,481.0,504.4,415,556,49.35,450,35
+2025-11-25,Boys Hostel 2,Breakfast,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Upma & Banana,2.4,447,200.0,227.6,224,279,19.25,235,11
+2025-11-25,Boys Hostel 2,Lunch,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Dal Makhani & Jeera Rice,4.3,447,354.0,348.7,371,411,14.0,381,10
+2025-11-25,Boys Hostel 2,Snacks,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Biscuits & Tea,2.5,447,211.0,204.7,197,238,14.35,228,31
+2025-11-25,Boys Hostel 2,Dinner,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Mix Veg & Dal Fry,3.1,447,334.0,371.6,332,406,25.9,374,42
+2025-11-25,Girls Hostel 1,Breakfast,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Bread Omelette / Toast,3.5,497,328.0,311.9,324,362,13.3,339,15
+2025-11-25,Girls Hostel 1,Lunch,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Rajma Chawal & Papad,4.6,497,318.0,395.3,413,461,16.8,431,18
+2025-11-25,Girls Hostel 1,Snacks,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Boiled Chana Chaat,2.1,497,279.0,284.9,276,301,8.75,287,11
+2025-11-25,Girls Hostel 1,Dinner,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Kadhai Paneer & Roti,4.6,497,322.0,366.3,390,425,12.25,399,9
+2025-11-25,Main Canteen,Breakfast,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Bread Omelette / Toast,3.5,859,,336.6,398,429,10.85,399,1
+2025-11-25,Main Canteen,Lunch,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Kadhi Pakora & Rice,3.8,859,704.0,668.7,747,836,31.15,720,27
+2025-11-25,Main Canteen,Snacks,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Pav Bhaji,4.6,859,428.0,524.6,645,596,0.0,616,29
+2025-11-25,Main Canteen,Dinner,Tuesday,1,11,0,0,Endterm_Exam,Rainy,16.6,Mix Veg & Dal Fry,3.1,859,419.0,407.0,448,525,26.95,435,13
+2025-11-26,Boys Hostel 1,Breakfast,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Masala Dosa & Sambar,4.7,611,370.0,353.7,389,407,6.3,421,32
+2025-11-26,Boys Hostel 1,Lunch,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Rajma Chawal & Papad,4.6,611,510.0,484.1,553,572,6.65,544,9
+2025-11-26,Boys Hostel 1,Snacks,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Bread Pakora & Chutney,4.0,611,300.0,278.4,308,315,2.45,324,16
+2025-11-26,Boys Hostel 1,Dinner,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Egg Curry / Mushroom Masala,4.1,611,415.0,480.6,506,560,18.9,505,1
+2025-11-26,Boys Hostel 2,Breakfast,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Masala Dosa & Sambar,4.7,442,224.0,220.0,278,276,0.0,264,14
+2025-11-26,Boys Hostel 2,Lunch,Wednesday,2,11,0,0,Endterm_Exam,Rainy,,Lauki Sabzi & Tawa Roti,1.8,442,371.0,344.6,328,406,27.3,326,2
+2025-11-26,Boys Hostel 2,Snacks,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Aloo Tikki Chaat,4.2,442,197.0,202.6,227,235,2.8,239,12
+2025-11-26,Boys Hostel 2,Dinner,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Mix Veg & Dal Fry,3.1,442,332.0,358.4,325,402,26.95,369,44
+2025-11-26,Girls Hostel 1,Breakfast,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Aloo Paratha & Curd,4.6,508,324.0,302.9,333,370,12.95,345,12
+2025-11-26,Girls Hostel 1,Lunch,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Kadhi Pakora & Rice,3.8,508,413.0,394.9,410,471,21.35,406,4
+2025-11-26,Girls Hostel 1,Snacks,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Bread Pakora & Chutney,4.0,508,276.0,279.0,309,307,0.0,303,6
+2025-11-26,Girls Hostel 1,Dinner,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Dal Tadka & Jeera Rice,3.7,508,390.0,362.6,404,435,10.85,381,23
+2025-11-26,Main Canteen,Breakfast,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Chole Bhature,4.8,846,398.0,330.9,410,423,4.55,428,18
+2025-11-26,Main Canteen,Lunch,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Aloo Gobi & Dal Fry,3.2,846,747.0,669.0,731,824,32.55,678,53
+2025-11-26,Main Canteen,Snacks,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Biscuits & Tea,2.5,846,645.0,513.4,514,587,25.55,547,33
+2025-11-26,Main Canteen,Dinner,Wednesday,2,11,0,0,Endterm_Exam,Rainy,22.9,Soyabean Curry & Roti,2.3,846,448.0,408.3,417,517,35.0,420,3
+2025-11-27,Boys Hostel 1,Breakfast,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Chole Bhature,4.8,592,389.0,351.6,400,395,0.0,408,8
+2025-11-27,Boys Hostel 1,Lunch,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Lauki Sabzi & Tawa Roti,1.8,592,553.0,500.0,414,555,49.35,427,13
+2025-11-27,Boys Hostel 1,Snacks,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Biscuits & Tea,2.5,592,308.0,281.7,268,305,12.95,271,3
+2025-11-27,Boys Hostel 1,Dinner,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Mix Veg & Dal Fry,3.1,592,506.0,479.6,468,543,26.25,452,16
+2025-11-27,Boys Hostel 2,Breakfast,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Upma & Banana,2.4,455,278.0,224.7,232,284,18.2,248,16
+2025-11-27,Boys Hostel 2,Lunch,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Tinda Masala & Plain Dal,1.6,455,328.0,339.3,312,418,37.1,334,22
+2025-11-27,Boys Hostel 2,Snacks,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Bread Pakora & Chutney,4.0,455,227.0,202.4,241,242,0.35,245,4
+2025-11-27,Boys Hostel 2,Dinner,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Paneer Butter Masala & Naan,4.9,455,325.0,352.4,402,413,3.85,401,1
+2025-11-27,Girls Hostel 1,Breakfast,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Poha & Jalebi,4.1,493,333.0,308.6,346,359,4.55,344,2
+2025-11-27,Girls Hostel 1,Lunch,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Lauki Sabzi & Tawa Roti,1.8,493,410.0,390.1,375,457,28.7,351,24
+2025-11-27,Girls Hostel 1,Snacks,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Samosa & Masala Chai,4.7,493,309.0,280.3,300,298,0.0,319,19
+2025-11-27,Girls Hostel 1,Dinner,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Simple Khichdi & Kadhi,2.0,493,404.0,362.3,350,422,25.2,347,3
+2025-11-27,Main Canteen,Breakfast,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Upma & Banana,2.4,849,410.0,340.0,354,424,24.5,365,11
+2025-11-27,Main Canteen,Lunch,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Hyderabadi Veg Biryani & Raita,4.9,849,731.0,661.9,791,827,12.6,763,28
+2025-11-27,Main Canteen,Snacks,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Pav Bhaji,4.6,849,514.0,501.6,654,590,0.0,639,15
+2025-11-27,Main Canteen,Dinner,Thursday,3,11,0,0,Endterm_Exam,Rainy,18.9,Mix Veg & Dal Fry,3.1,849,417.0,395.3,444,519,26.25,423,21
+2025-11-28,Boys Hostel 1,Breakfast,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Masala Dosa & Sambar,4.7,611,400.0,355.4,368,407,13.65,397,29
+2025-11-28,Boys Hostel 1,Lunch,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Aloo Gobi & Dal Fry,3.2,611,414.0,482.9,443,572,45.15,451,8
+2025-11-28,Boys Hostel 1,Snacks,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Biscuits & Tea,2.5,611,268.0,283.6,253,315,21.7,246,7
+2025-11-28,Boys Hostel 1,Dinner,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Paneer Butter Masala & Naan,4.9,611,,467.3,569,560,0.0,517,52
+2025-11-28,Boys Hostel 2,Breakfast,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Masala Dosa & Sambar,4.7,453,,222.3,253,283,10.5,291,38
+2025-11-28,Boys Hostel 2,Lunch,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Kadhi Pakora & Rice,3.8,453,312.0,338.6,367,416,17.15,346,21
+2025-11-28,Boys Hostel 2,Snacks,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Bread Pakora & Chutney,4.0,453,241.0,207.9,220,241,7.35,215,5
+2025-11-28,Boys Hostel 2,Dinner,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Dal Tadka & Jeera Rice,3.7,453,402.0,354.7,336,412,26.6,351,15
+2025-11-28,Girls Hostel 1,Breakfast,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Upma & Banana,2.4,494,346.0,315.7,271,360,31.15,285,14
+2025-11-28,Girls Hostel 1,Lunch,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Tinda Masala & Plain Dal,1.6,494,375.0,382.1,330,458,44.8,328,2
+2025-11-28,Girls Hostel 1,Snacks,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Pav Bhaji,4.6,494,300.0,280.3,271,299,9.8,277,6
+2025-11-28,Girls Hostel 1,Dinner,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Egg Curry / Mushroom Masala,4.1,494,350.0,360.1,371,423,18.2,370,1
+2025-11-28,Main Canteen,Breakfast,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Upma & Banana,2.4,849,354.0,332.9,334,424,31.5,324,10
+2025-11-28,Main Canteen,Lunch,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Lauki Sabzi & Tawa Roti,1.8,849,791.0,671.4,603,827,78.4,578,25
+2025-11-28,Main Canteen,Snacks,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Bread Pakora & Chutney,4.0,849,654.0,501.7,534,590,19.6,535,1
+2025-11-28,Main Canteen,Dinner,Friday,4,11,0,0,Endterm_Exam,Cloudy,22.4,Soyabean Curry & Roti,2.3,849,444.0,387.6,400,519,41.65,379,21
+2025-11-29,Boys Hostel 1,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Masala Dosa & Sambar,4.7,601,368.0,349.1,298,401,36.05,325,27
+2025-11-29,Boys Hostel 1,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Kadhi Pakora & Rice,3.8,601,443.0,484.0,446,563,40.95,411,35
+2025-11-29,Boys Hostel 1,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Veg Maggi & Cold Coffee,4.5,601,253.0,275.9,249,310,21.35,243,6
+2025-11-29,Boys Hostel 1,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Kadhai Paneer & Roti,4.6,601,569.0,484.4,505,551,16.1,467,38
+2025-11-29,Boys Hostel 2,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Idli Vada & Chutney,3.9,456,253.0,225.4,203,285,28.7,195,8
+2025-11-29,Boys Hostel 2,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Dal Makhani & Jeera Rice,4.3,456,367.0,345.3,327,419,32.2,332,5
+2025-11-29,Boys Hostel 2,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Pav Bhaji,4.6,456,220.0,210.6,193,243,17.5,193,0
+2025-11-29,Boys Hostel 2,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Dal Tadka & Jeera Rice,3.7,456,336.0,343.0,304,414,38.5,309,5
+2025-11-29,Girls Hostel 1,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Masala Dosa & Sambar,4.7,502,271.0,307.4,316,366,17.5,278,38
+2025-11-29,Girls Hostel 1,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Rajma Chawal & Papad,4.6,502,330.0,369.3,390,466,26.6,350,40
+2025-11-29,Girls Hostel 1,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Veg Maggi & Cold Coffee,4.5,502,271.0,279.0,255,304,17.15,256,1
+2025-11-29,Girls Hostel 1,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Dal Tadka & Jeera Rice,3.7,502,371.0,359.1,344,430,30.1,328,16
+2025-11-29,Main Canteen,Breakfast,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Chole Bhature,4.8,843,334.0,323.9,235,421,65.1,264,29
+2025-11-29,Main Canteen,Lunch,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Dal Makhani & Jeera Rice,4.3,843,603.0,644.9,429,821,137.2,462,33
+2025-11-29,Main Canteen,Snacks,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Pav Bhaji,4.6,843,534.0,489.0,388,585,68.95,367,21
+2025-11-29,Main Canteen,Dinner,Saturday,5,11,1,0,Endterm_Exam,Sunny,26.7,Paneer Butter Masala & Naan,4.9,843,400.0,379.1,298,516,76.3,334,36
+2025-11-30,Boys Hostel 1,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Upma & Banana,2.4,598,298.0,345.6,237,399,56.7,245,8
+2025-11-30,Boys Hostel 1,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Rajma Chawal & Papad,4.6,598,446.0,473.9,464,560,33.6,426,38
+2025-11-30,Boys Hostel 1,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Pav Bhaji,4.6,598,249.0,274.3,244,308,22.4,232,12
+2025-11-30,Boys Hostel 1,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Kadhai Paneer & Roti,4.6,598,505.0,489.9,477,549,25.2,459,18
+2025-11-30,Boys Hostel 2,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Idli Vada & Chutney,3.9,457,203.0,226.9,179,286,37.45,188,9
+2025-11-30,Boys Hostel 2,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Rajma Chawal & Papad,4.6,457,327.0,341.7,348,420,25.2,318,30
+2025-11-30,Boys Hostel 2,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Veg Maggi & Cold Coffee,4.5,457,193.0,211.9,185,243,20.3,192,7
+2025-11-30,Boys Hostel 2,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Paneer Butter Masala & Naan,4.9,457,304.0,339.7,328,415,30.45,311,17
+2025-11-30,Girls Hostel 1,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Poha & Jalebi,4.1,493,316.0,312.9,264,359,33.25,266,2
+2025-11-30,Girls Hostel 1,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Hyderabadi Veg Biryani & Raita,4.9,493,390.0,374.3,365,457,32.2,385,20
+2025-11-30,Girls Hostel 1,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Bread Pakora & Chutney,4.0,493,255.0,276.9,253,298,15.75,230,23
+2025-11-30,Girls Hostel 1,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Egg Curry / Mushroom Masala,4.1,493,344.0,355.6,342,422,28.0,333,9
+2025-11-30,Main Canteen,Breakfast,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Chole Bhature,4.8,855,235.0,323.6,208,427,76.65,216,8
+2025-11-30,Main Canteen,Lunch,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Dal Makhani & Jeera Rice,4.3,855,429.0,639.6,453,832,132.65,422,31
+2025-11-30,Main Canteen,Snacks,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Bread Pakora & Chutney,4.0,855,388.0,494.6,331,594,92.05,335,4
+2025-11-30,Main Canteen,Dinner,Sunday,6,11,1,0,Endterm_Exam,Sunny,26.1,Kadhai Paneer & Roti,4.6,855,298.0,384.1,275,523,86.8,269,6
+2025-12-01,Boys Hostel 1,Breakfast,Monday,0,12,0,0,Regular,Cloudy,13.8,Bread Omelette / Toast,3.5,605,237.0,341.4,359,403,15.4,350,9
+2025-12-01,Boys Hostel 1,Lunch,Monday,0,12,0,0,Regular,Cloudy,13.8,Rajma Chawal & Papad,4.6,605,464.0,474.4,536,567,10.85,563,27
+2025-12-01,Boys Hostel 1,Snacks,Monday,0,12,0,0,Regular,Cloudy,13.8,Veg Maggi & Cold Coffee,4.5,605,244.0,271.1,305,312,2.45,304,1
+2025-12-01,Boys Hostel 1,Dinner,Monday,0,12,0,0,Regular,Cloudy,13.8,Egg Curry / Mushroom Masala,4.1,605,477.0,488.7,493,555,21.7,537,44
+2025-12-01,Boys Hostel 2,Breakfast,Monday,0,12,0,0,Regular,Cloudy,13.8,Poha & Jalebi,4.1,455,179.0,224.1,267,284,5.95,260,7
+2025-12-01,Boys Hostel 2,Lunch,Monday,0,12,0,0,Regular,Cloudy,13.8,Hyderabadi Veg Biryani & Raita,4.9,455,348.0,343.9,448,418,0.0,437,11
+2025-12-01,Boys Hostel 2,Snacks,Monday,0,12,0,0,Regular,Cloudy,13.8,Samosa & Masala Chai,4.7,455,185.0,210.6,250,242,0.0,249,1
+2025-12-01,Boys Hostel 2,Dinner,Monday,0,12,0,0,Regular,Cloudy,13.8,Mix Veg & Dal Fry,3.1,455,328.0,337.3,376,413,12.95,369,7
+2025-12-01,Girls Hostel 1,Breakfast,Monday,0,12,0,0,Regular,Cloudy,13.8,Bread Omelette / Toast,3.5,508,264.0,311.7,327,370,15.05,336,9
+2025-12-01,Girls Hostel 1,Lunch,Monday,0,12,0,0,Regular,Cloudy,13.8,Kadhi Pakora & Rice,3.8,508,365.0,371.6,444,471,9.45,422,22
+2025-12-01,Girls Hostel 1,Snacks,Monday,0,12,0,0,Regular,Cloudy,13.8,Veg Maggi & Cold Coffee,4.5,508,253.0,277.6,296,307,3.85,303,7
+2025-12-01,Girls Hostel 1,Dinner,Monday,0,12,0,0,Regular,Cloudy,13.8,Egg Curry / Mushroom Masala,4.1,508,342.0,360.4,423,435,4.2,406,17
+2025-12-01,Main Canteen,Breakfast,Monday,0,12,0,0,Regular,Cloudy,13.8,Aloo Paratha & Curd,4.6,856,208.0,328.9,394,428,11.9,396,2
+2025-12-01,Main Canteen,Lunch,Monday,0,12,0,0,Regular,Cloudy,13.8,Aloo Gobi & Dal Fry,3.2,856,453.0,636.9,711,833,42.7,691,20
+2025-12-01,Main Canteen,Snacks,Monday,0,12,0,0,Regular,Cloudy,13.8,Bread Pakora & Chutney,4.0,856,331.0,499.1,533,594,21.35,535,2
+2025-12-01,Main Canteen,Dinner,Monday,0,12,0,0,Regular,Cloudy,13.8,Soyabean Curry & Roti,2.3,856,275.0,385.9,398,523,43.75,400,2
+2025-12-02,Boys Hostel 1,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Chole Bhature,4.8,611,359.0,345.9,411,407,0.0,424,13
+2025-12-02,Boys Hostel 1,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Rajma Chawal & Papad,4.6,611,536.0,480.9,556,572,5.6,600,44
+2025-12-02,Boys Hostel 1,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Aloo Tikki Chaat,4.2,611,305.0,275.3,302,315,4.55,323,21
+2025-12-02,Boys Hostel 1,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Dal Tadka & Jeera Rice,3.7,611,493.0,490.4,507,560,18.55,523,16
+2025-12-02,Boys Hostel 2,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Aloo Paratha & Curd,4.6,461,267.0,233.7,272,288,5.6,279,7
+2025-12-02,Boys Hostel 2,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Rajma Chawal & Papad,4.6,461,448.0,357.3,452,423,0.0,442,10
+2025-12-02,Boys Hostel 2,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Aloo Tikki Chaat,4.2,461,250.0,216.1,244,245,0.35,239,5
+2025-12-02,Boys Hostel 2,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Dal Tadka & Jeera Rice,3.7,461,376.0,343.3,400,419,6.65,391,9
+2025-12-02,Girls Hostel 1,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Aloo Paratha & Curd,4.6,498,327.0,311.6,364,363,0.0,352,12
+2025-12-02,Girls Hostel 1,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Rajma Chawal & Papad,4.6,498,444.0,389.6,465,462,0.0,456,9
+2025-12-02,Girls Hostel 1,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Aloo Tikki Chaat,4.2,498,296.0,280.0,310,301,0.0,292,18
+2025-12-02,Girls Hostel 1,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Mix Veg & Dal Fry,3.1,498,423.0,374.9,385,426,14.35,387,2
+2025-12-02,Main Canteen,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Upma & Banana,2.4,856,394.0,333.3,372,428,19.6,359,13
+2025-12-02,Main Canteen,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Chole Chawal & Salad,4.4,856,711.0,637.9,827,833,2.1,825,2
+2025-12-02,Main Canteen,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Samosa & Masala Chai,4.7,856,533.0,514.1,655,594,0.0,646,9
+2025-12-02,Main Canteen,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,16.7,Dal Tadka & Jeera Rice,3.7,856,398.0,382.9,491,523,11.2,443,48
+2025-12-03,Boys Hostel 1,Breakfast,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Upma & Banana,2.4,592,411.0,351.7,320,395,26.25,339,19
+2025-12-03,Boys Hostel 1,Lunch,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Dal Makhani & Jeera Rice,4.3,592,556.0,487.4,530,555,8.75,561,31
+2025-12-03,Boys Hostel 1,Snacks,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Veg Maggi & Cold Coffee,4.5,592,302.0,275.6,308,305,0.0,314,6
+2025-12-03,Boys Hostel 1,Dinner,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Egg Curry / Mushroom Masala,4.1,592,507.0,503.6,533,543,3.5,532,1
+2025-12-03,Boys Hostel 2,Breakfast,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Idli Vada & Chutney,3.9,458,272.0,240.6,267,286,6.65,269,2
+2025-12-03,Boys Hostel 2,Lunch,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Hyderabadi Veg Biryani & Raita,4.9,458,452.0,368.9,452,421,0.0,453,1
+2025-12-03,Boys Hostel 2,Snacks,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Boiled Chana Chaat,2.1,458,244.0,222.9,205,244,13.65,208,3
+2025-12-03,Boys Hostel 2,Dinner,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Paneer Butter Masala & Naan,4.9,458,400.0,353.0,430,416,0.0,427,3
+2025-12-03,Girls Hostel 1,Breakfast,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Idli Vada & Chutney,3.9,498,364.0,317.3,373,363,0.0,364,9
+2025-12-03,Girls Hostel 1,Lunch,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Rajma Chawal & Papad,4.6,498,465.0,397.0,460,462,0.7,463,3
+2025-12-03,Girls Hostel 1,Snacks,Wednesday,2,12,0,0,Regular,Cloudy,,Pav Bhaji,4.6,498,310.0,284.9,316,301,0.0,316,0
+2025-12-03,Girls Hostel 1,Dinner,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Egg Curry / Mushroom Masala,4.1,498,385.0,374.1,408,426,6.3,406,2
+2025-12-03,Main Canteen,Breakfast,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Bread Omelette / Toast,3.5,857,372.0,329.6,392,428,12.6,388,4
+2025-12-03,Main Canteen,Lunch,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Hyderabadi Veg Biryani & Raita,4.9,857,827.0,649.3,824,834,3.5,842,18
+2025-12-03,Main Canteen,Snacks,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Veg Maggi & Cold Coffee,4.5,857,655.0,515.6,646,595,0.0,685,39
+2025-12-03,Main Canteen,Dinner,Wednesday,2,12,0,0,Regular,Cloudy,11.6,Paneer Butter Masala & Naan,4.9,857,491.0,389.0,516,524,2.8,541,25
+2025-12-04,Boys Hostel 1,Breakfast,Thursday,3,12,0,0,Regular,Cloudy,12.6,Bread Omelette / Toast,3.5,605,320.0,341.9,370,403,11.55,362,8
+2025-12-04,Boys Hostel 1,Lunch,Thursday,3,12,0,0,Regular,Cloudy,12.6,Aloo Gobi & Dal Fry,3.2,605,530.0,484.1,516,567,17.85,526,10
+2025-12-04,Boys Hostel 1,Snacks,Thursday,3,12,0,0,Regular,Cloudy,12.6,Pav Bhaji,4.6,605,308.0,275.6,305,312,2.45,320,15
+2025-12-04,Boys Hostel 1,Dinner,Thursday,3,12,0,0,Regular,Cloudy,12.6,Simple Khichdi & Kadhi,2.0,605,533.0,507.4,473,555,28.7,470,3
+2025-12-04,Boys Hostel 2,Breakfast,Thursday,3,12,0,0,Regular,Cloudy,12.6,Idli Vada & Chutney,3.9,454,267.0,239.0,264,284,7.0,272,8
+2025-12-04,Boys Hostel 2,Lunch,Thursday,3,12,0,0,Regular,Cloudy,12.6,Hyderabadi Veg Biryani & Raita,4.9,454,452.0,386.6,442,417,0.0,457,15
+2025-12-04,Boys Hostel 2,Snacks,Thursday,3,12,0,0,Regular,Cloudy,12.6,Pav Bhaji,4.6,454,205.0,219.7,231,242,3.85,248,17
+2025-12-04,Boys Hostel 2,Dinner,Thursday,3,12,0,0,Regular,Cloudy,12.6,Kadhai Paneer & Roti,4.6,454,430.0,368.0,415,412,0.0,418,3
+2025-12-04,Girls Hostel 1,Breakfast,Thursday,3,12,0,0,Regular,Cloudy,12.6,Plain Dalia & Sprouts,1.9,508,373.0,323.0,309,370,21.35,319,10
+2025-12-04,Girls Hostel 1,Lunch,Thursday,3,12,0,0,Regular,Cloudy,12.6,Dal Makhani & Jeera Rice,4.3,508,460.0,404.1,452,471,6.65,455,3
+2025-12-04,Girls Hostel 1,Snacks,Thursday,3,12,0,0,Regular,Cloudy,12.6,Biscuits & Tea,2.5,508,316.0,285.9,269,307,13.3,279,10
+2025-12-04,Girls Hostel 1,Dinner,Thursday,3,12,0,0,Regular,Cloudy,12.6,Soyabean Curry & Roti,2.3,508,408.0,374.7,352,435,29.05,366,14
+2025-12-04,Main Canteen,Breakfast,Thursday,3,12,0,0,Regular,Cloudy,12.6,Chole Bhature,4.8,849,392.0,327.0,434,424,0.0,434,0
+2025-12-04,Main Canteen,Lunch,Thursday,3,12,0,0,Regular,Cloudy,12.6,Tinda Masala & Plain Dal,1.6,849,824.0,662.6,681,827,51.1,694,13
+2025-12-04,Main Canteen,Snacks,Thursday,3,12,0,0,Regular,Cloudy,12.6,Boiled Chana Chaat,2.1,849,646.0,534.4,482,590,37.8,524,42
+2025-12-04,Main Canteen,Dinner,Thursday,3,12,0,0,Regular,Cloudy,12.6,Kadhai Paneer & Roti,4.6,849,516.0,403.1,536,519,0.0,520,16
+2025-12-05,Boys Hostel 1,Breakfast,Friday,4,12,0,0,Regular,Sunny,17.8,Plain Dalia & Sprouts,1.9,608,370.0,337.6,337,405,23.8,322,15
+2025-12-05,Boys Hostel 1,Lunch,Friday,4,12,0,0,Regular,Sunny,17.8,Aloo Gobi & Dal Fry,3.2,608,516.0,498.7,495,570,26.25,503,8
+2025-12-05,Boys Hostel 1,Snacks,Friday,4,12,0,0,Regular,Sunny,17.8,Samosa & Masala Chai,4.7,608,305.0,280.9,310,313,1.05,307,3
+2025-12-05,Boys Hostel 1,Dinner,Friday,4,12,0,0,Regular,Sunny,17.8,Mix Veg & Dal Fry,3.1,608,473.0,508.1,468,558,31.5,484,16
+2025-12-05,Boys Hostel 2,Breakfast,Friday,4,12,0,0,Regular,Sunny,17.8,Upma & Banana,2.4,449,264.0,243.6,236,281,15.75,232,4
+2025-12-05,Boys Hostel 2,Lunch,Friday,4,12,0,0,Regular,Sunny,17.8,Hyderabadi Veg Biryani & Raita,4.9,449,442.0,405.1,428,412,0.0,440,12
+2025-12-05,Boys Hostel 2,Snacks,Friday,4,12,0,0,Regular,Sunny,17.8,Veg Maggi & Cold Coffee,4.5,449,231.0,218.3,221,239,6.3,233,12
+2025-12-05,Boys Hostel 2,Dinner,Friday,4,12,0,0,Regular,Sunny,17.8,Paneer Butter Masala & Naan,4.9,449,415.0,369.9,413,408,0.0,413,0
+2025-12-05,Girls Hostel 1,Breakfast,Friday,4,12,0,0,Regular,Sunny,17.8,Masala Dosa & Sambar,4.7,493,309.0,317.7,390,359,0.0,356,34
+2025-12-05,Girls Hostel 1,Lunch,Friday,4,12,0,0,Regular,Sunny,17.8,Aloo Gobi & Dal Fry,3.2,493,452.0,415.1,390,457,23.45,404,14
+2025-12-05,Girls Hostel 1,Snacks,Friday,4,12,0,0,Regular,Sunny,17.8,Veg Maggi & Cold Coffee,4.5,493,269.0,281.4,286,298,4.2,290,4
+2025-12-05,Girls Hostel 1,Dinner,Friday,4,12,0,0,Regular,Sunny,17.8,Soyabean Curry & Roti,2.3,493,352.0,375.0,328,422,32.9,350,22
+2025-12-05,Main Canteen,Breakfast,Friday,4,12,0,0,Regular,Sunny,17.8,Chole Bhature,4.8,849,434.0,338.4,428,424,0.0,431,3
+2025-12-05,Main Canteen,Lunch,Friday,4,12,0,0,Regular,Sunny,17.8,Rajma Chawal & Papad,4.6,849,681.0,646.9,806,827,7.35,779,27
+2025-12-05,Main Canteen,Snacks,Friday,4,12,0,0,Regular,Sunny,17.8,Samosa & Masala Chai,4.7,849,482.0,509.9,626,590,0.0,640,14
+2025-12-05,Main Canteen,Dinner,Friday,4,12,0,0,Regular,Sunny,17.8,Dal Tadka & Jeera Rice,3.7,849,536.0,416.3,493,519,9.1,480,13
+2025-12-06,Boys Hostel 1,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.3,Aloo Paratha & Curd,4.6,598,337.0,333.1,364,399,12.25,333,31
+2025-12-06,Boys Hostel 1,Lunch,Saturday,5,12,1,0,Regular,Cold,10.3,Rajma Chawal & Papad,4.6,598,495.0,506.1,523,560,12.95,540,17
+2025-12-06,Boys Hostel 1,Snacks,Saturday,5,12,1,0,Regular,Cold,10.3,Pav Bhaji,4.6,598,310.0,289.0,313,308,0.0,329,16
+2025-12-06,Boys Hostel 1,Dinner,Saturday,5,12,1,0,Regular,Cold,10.3,Paneer Butter Masala & Naan,4.9,598,468.0,493.7,588,549,0.0,558,30
+2025-12-06,Boys Hostel 2,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.3,Idli Vada & Chutney,3.9,459,236.0,241.1,230,287,19.95,224,6
+2025-12-06,Boys Hostel 2,Lunch,Saturday,5,12,1,0,Regular,Cold,10.3,Hyderabadi Veg Biryani & Raita,4.9,459,428.0,413.9,452,422,0.0,442,10
+2025-12-06,Boys Hostel 2,Snacks,Saturday,5,12,1,0,Regular,Cold,10.3,Bread Pakora & Chutney,4.0,459,221.0,218.4,239,244,1.75,234,5
+2025-12-06,Boys Hostel 2,Dinner,Saturday,5,12,1,0,Regular,Cold,10.3,Dal Tadka & Jeera Rice,3.7,459,413.0,380.9,374,417,15.05,374,0
+2025-12-06,Girls Hostel 1,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.3,Upma & Banana,2.4,502,390.0,334.7,284,366,28.7,301,17
+2025-12-06,Girls Hostel 1,Lunch,Saturday,5,12,1,0,Regular,Cold,10.3,Chole Chawal & Salad,4.4,502,390.0,423.7,459,466,2.45,450,9
+2025-12-06,Girls Hostel 1,Snacks,Saturday,5,12,1,0,Regular,Cold,10.3,Pav Bhaji,4.6,502,286.0,283.6,346,304,0.0,328,18
+2025-12-06,Girls Hostel 1,Dinner,Saturday,5,12,1,0,Regular,Cold,10.3,Dal Tadka & Jeera Rice,3.7,502,328.0,368.9,385,430,15.75,367,18
+2025-12-06,Main Canteen,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.3,Poha & Jalebi,4.1,853,428.0,351.9,256,426,59.5,262,6
+2025-12-06,Main Canteen,Lunch,Saturday,5,12,1,0,Regular,Cold,10.3,Dal Makhani & Jeera Rice,4.3,853,806.0,675.9,546,830,99.4,549,3
+2025-12-06,Main Canteen,Snacks,Saturday,5,12,1,0,Regular,Cold,10.3,Pav Bhaji,4.6,853,626.0,523.0,482,592,38.5,451,31
+2025-12-06,Main Canteen,Dinner,Saturday,5,12,1,0,Regular,Cold,10.3,Mix Veg & Dal Fry,3.1,853,493.0,429.6,334,522,65.8,331,3
+2025-12-07,Boys Hostel 1,Breakfast,Sunday,6,12,1,0,Regular,Cold,7.9,Aloo Paratha & Curd,4.6,600,364.0,342.6,324,400,26.6,343,19
+2025-12-07,Boys Hostel 1,Lunch,Sunday,6,12,1,0,Regular,Cold,7.9,Aloo Gobi & Dal Fry,3.2,600,523.0,517.1,477,562,29.75,495,18
+2025-12-07,Boys Hostel 1,Snacks,Sunday,6,12,1,0,Regular,Cold,7.9,Biscuits & Tea,2.5,600,313.0,298.1,273,309,12.6,287,14
+2025-12-07,Boys Hostel 1,Dinner,Sunday,6,12,1,0,Regular,Cold,7.9,Mix Veg & Dal Fry,3.1,600,588.0,505.6,485,550,22.75,487,2
+2025-12-07,Boys Hostel 2,Breakfast,Sunday,6,12,1,0,Regular,Cold,7.9,Upma & Banana,2.4,457,230.0,245.0,194,286,32.2,200,6
+2025-12-07,Boys Hostel 2,Lunch,Sunday,6,12,1,0,Regular,Cold,7.9,Rajma Chawal & Papad,4.6,457,452.0,431.7,423,420,0.0,445,22
+2025-12-07,Boys Hostel 2,Snacks,Sunday,6,12,1,0,Regular,Cold,7.9,Pav Bhaji,4.6,457,239.0,225.0,237,243,2.1,248,11
+2025-12-07,Boys Hostel 2,Dinner,Sunday,6,12,1,0,Regular,Cold,7.9,Paneer Butter Masala & Naan,4.9,457,374.0,390.9,379,415,12.6,417,38
+2025-12-07,Girls Hostel 1,Breakfast,Sunday,6,12,1,0,Regular,Cold,7.9,Bread Omelette / Toast,3.5,496,284.0,330.1,291,362,24.85,281,10
+2025-12-07,Girls Hostel 1,Lunch,Sunday,6,12,1,0,Regular,Cold,7.9,Kadhi Pakora & Rice,3.8,496,459.0,433.6,434,460,9.1,443,9
+2025-12-07,Girls Hostel 1,Snacks,Sunday,6,12,1,0,Regular,Cold,7.9,Samosa & Masala Chai,4.7,496,346.0,296.6,320,300,0.0,337,17
+2025-12-07,Girls Hostel 1,Dinner,Sunday,6,12,1,0,Regular,Cold,7.9,Soyabean Curry & Roti,2.3,496,385.0,374.7,353,425,25.2,350,3
+2025-12-07,Main Canteen,Breakfast,Sunday,6,12,1,0,Regular,Cold,7.9,Idli Vada & Chutney,3.9,849,256.0,354.9,224,424,70.0,207,17
+2025-12-07,Main Canteen,Lunch,Sunday,6,12,1,0,Regular,Cold,7.9,Dal Makhani & Jeera Rice,4.3,849,546.0,692.6,492,827,117.25,546,54
+2025-12-07,Main Canteen,Snacks,Sunday,6,12,1,0,Regular,Cold,7.9,Veg Maggi & Cold Coffee,4.5,849,482.0,536.4,458,590,46.2,470,12
+2025-12-07,Main Canteen,Dinner,Sunday,6,12,1,0,Regular,Cold,7.9,Paneer Butter Masala & Naan,4.9,849,334.0,434.7,344,519,61.25,353,9
+2025-12-08,Boys Hostel 1,Breakfast,Monday,0,12,0,0,Regular,Sunny,15.3,Upma & Banana,2.4,600,324.0,355.0,320,400,28.0,324,4
+2025-12-08,Boys Hostel 1,Lunch,Monday,0,12,0,0,Regular,Sunny,15.3,Kadhi Pakora & Rice,3.8,600,477.0,519.0,511,562,17.85,520,9
+2025-12-08,Boys Hostel 1,Snacks,Monday,0,12,0,0,Regular,Sunny,15.3,Veg Maggi & Cold Coffee,4.5,600,273.0,302.3,304,309,1.75,305,1
+2025-12-08,Boys Hostel 1,Dinner,Monday,0,12,0,0,Regular,Sunny,15.3,Kadhai Paneer & Roti,4.6,600,485.0,506.7,567,550,0.0,572,5
+2025-12-08,Boys Hostel 2,Breakfast,Monday,0,12,0,0,Regular,Sunny,15.3,Plain Dalia & Sprouts,1.9,455,194.0,247.1,219,284,22.75,216,3
+2025-12-08,Boys Hostel 2,Lunch,Monday,0,12,0,0,Regular,Sunny,15.3,Rajma Chawal & Papad,4.6,455,423.0,442.4,436,418,0.0,428,8
+2025-12-08,Boys Hostel 2,Snacks,Monday,0,12,0,0,Regular,Sunny,15.3,Veg Maggi & Cold Coffee,4.5,455,237.0,232.4,240,242,0.7,238,2
+2025-12-08,Boys Hostel 2,Dinner,Monday,0,12,0,0,Regular,Sunny,15.3,Dal Tadka & Jeera Rice,3.7,455,379.0,398.1,377,413,12.6,384,7
+2025-12-08,Girls Hostel 1,Breakfast,Monday,0,12,0,0,Regular,Sunny,15.3,Poha & Jalebi,4.1,501,291.0,334.0,337,365,9.8,355,18
+2025-12-08,Girls Hostel 1,Lunch,Monday,0,12,0,0,Regular,Sunny,15.3,Tinda Masala & Plain Dal,1.6,501,434.0,443.4,364,465,35.35,377,13
+2025-12-08,Girls Hostel 1,Snacks,Monday,0,12,0,0,Regular,Sunny,15.3,Bread Pakora & Chutney,4.0,501,320.0,306.1,289,303,4.9,299,10
+2025-12-08,Girls Hostel 1,Dinner,Monday,0,12,0,0,Regular,Sunny,15.3,Paneer Butter Masala & Naan,4.9,501,353.0,376.3,416,429,4.55,418,2
+2025-12-08,Main Canteen,Breakfast,Monday,0,12,0,0,Regular,Sunny,15.3,Aloo Paratha & Curd,4.6,850,,357.1,402,425,8.05,423,21
+2025-12-08,Main Canteen,Lunch,Monday,0,12,0,0,Regular,Sunny,15.3,Tinda Masala & Plain Dal,1.6,850,492.0,698.1,615,827,74.2,634,19
+2025-12-08,Main Canteen,Snacks,Monday,0,12,0,0,Regular,Sunny,15.3,Pav Bhaji,4.6,850,458.0,554.6,593,590,0.0,638,45
+2025-12-08,Main Canteen,Dinner,Monday,0,12,0,0,Regular,Sunny,15.3,Paneer Butter Masala & Naan,4.9,850,344.0,444.6,516,520,1.4,511,5
+2025-12-09,Boys Hostel 1,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Chole Bhature,4.8,592,320.0,349.4,405,395,0.0,409,4
+2025-12-09,Boys Hostel 1,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Aloo Gobi & Dal Fry,3.2,592,511.0,515.4,511,555,15.4,511,0
+2025-12-09,Boys Hostel 1,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Boiled Chana Chaat,2.1,592,304.0,302.1,262,305,15.05,265,3
+2025-12-09,Boys Hostel 1,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Dal Tadka & Jeera Rice,3.7,592,567.0,517.3,529,543,4.9,517,12
+2025-12-09,Boys Hostel 2,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Upma & Banana,2.4,449,219.0,240.3,224,281,19.95,224,0
+2025-12-09,Boys Hostel 2,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Aloo Gobi & Dal Fry,3.2,449,,440.7,388,412,8.4,390,2
+2025-12-09,Boys Hostel 2,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Boiled Chana Chaat,2.1,449,240.0,231.0,203,239,12.6,201,2
+2025-12-09,Boys Hostel 2,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Egg Curry / Mushroom Masala,4.1,449,377.0,398.3,397,408,3.85,421,24
+2025-12-09,Girls Hostel 1,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Aloo Paratha & Curd,4.6,507,337.0,335.4,370,370,0.0,379,9
+2025-12-09,Girls Hostel 1,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Dal Makhani & Jeera Rice,4.3,507,364.0,432.0,449,470,7.35,458,9
+2025-12-09,Girls Hostel 1,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Boiled Chana Chaat,2.1,507,289.0,305.1,275,307,11.2,275,0
+2025-12-09,Girls Hostel 1,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Egg Curry / Mushroom Masala,4.1,507,416.0,375.3,436,434,0.0,412,24
+2025-12-09,Main Canteen,Breakfast,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Plain Dalia & Sprouts,1.9,857,402.0,358.3,340,428,30.8,361,21
+2025-12-09,Main Canteen,Lunch,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Kadhi Pakora & Rice,3.8,857,615.0,684.4,766,834,23.8,756,10
+2025-12-09,Main Canteen,Snacks,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Bread Pakora & Chutney,4.0,857,593.0,563.1,557,595,13.3,584,27
+2025-12-09,Main Canteen,Dinner,Tuesday,1,12,0,0,Regular,Cloudy,13.8,Paneer Butter Masala & Naan,4.9,857,516.0,461.4,542,524,0.0,549,7
+2025-12-10,Boys Hostel 1,Breakfast,Wednesday,2,12,0,0,Regular,Sunny,19.8,Aloo Paratha & Curd,4.6,593,405.0,348.6,409,395,0.0,408,1
+2025-12-10,Boys Hostel 1,Lunch,Wednesday,2,12,0,0,Regular,Sunny,19.8,Dal Makhani & Jeera Rice,4.3,593,511.0,509.0,523,556,11.55,548,25
+2025-12-10,Boys Hostel 1,Snacks,Wednesday,2,12,0,0,Regular,Sunny,19.8,Veg Maggi & Cold Coffee,4.5,593,262.0,296.4,289,306,5.95,302,13
+2025-12-10,Boys Hostel 1,Dinner,Wednesday,2,12,0,0,Regular,Sunny,19.8,Kadhai Paneer & Roti,4.6,593,529.0,520.4,537,544,2.45,568,31
+2025-12-10,Boys Hostel 2,Breakfast,Wednesday,2,12,0,0,Regular,Sunny,19.8,Chole Bhature,4.8,450,224.0,233.4,274,281,2.45,264,10
+2025-12-10,Boys Hostel 2,Lunch,Wednesday,2,12,0,0,Regular,Sunny,19.8,Dal Makhani & Jeera Rice,4.3,450,388.0,431.6,374,413,13.65,400,26
+2025-12-10,Boys Hostel 2,Snacks,Wednesday,2,12,0,0,Regular,Sunny,19.8,Biscuits & Tea,2.5,450,203.0,225.1,193,239,16.1,202,9
+2025-12-10,Boys Hostel 2,Dinner,Wednesday,2,12,0,0,Regular,Sunny,19.8,Soyabean Curry & Roti,2.3,450,397.0,397.9,334,409,26.25,342,8
+2025-12-10,Girls Hostel 1,Breakfast,Wednesday,2,12,0,0,Regular,Sunny,19.8,Chole Bhature,4.8,506,370.0,336.3,349,369,7.0,400,51
+2025-12-10,Girls Hostel 1,Lunch,Wednesday,2,12,0,0,Regular,Sunny,19.8,Kadhi Pakora & Rice,3.8,506,449.0,429.7,454,469,5.25,440,14
+2025-12-10,Girls Hostel 1,Snacks,Wednesday,2,12,0,0,Regular,Sunny,19.8,Pav Bhaji,4.6,506,275.0,300.1,314,306,0.0,320,6
+2025-12-10,Girls Hostel 1,Dinner,Wednesday,2,12,0,0,Regular,Sunny,19.8,Paneer Butter Masala & Naan,4.9,506,436.0,382.6,449,433,0.0,437,12
+2025-12-10,Main Canteen,Breakfast,Wednesday,2,12,0,0,Regular,Sunny,19.8,Chole Bhature,4.8,861,340.0,353.7,400,430,10.5,437,37
+2025-12-10,Main Canteen,Lunch,Wednesday,2,12,0,0,Regular,Sunny,19.8,Tinda Masala & Plain Dal,1.6,861,766.0,675.7,661,838,61.95,658,3
+2025-12-10,Main Canteen,Snacks,Wednesday,2,12,0,0,Regular,Sunny,19.8,Pav Bhaji,4.6,861,557.0,549.1,595,598,1.05,639,44
+2025-12-10,Main Canteen,Dinner,Wednesday,2,12,0,0,Regular,Sunny,19.8,Simple Khichdi & Kadhi,2.0,861,542.0,468.7,440,527,30.45,464,24
+2025-12-11,Boys Hostel 1,Breakfast,Thursday,3,12,0,0,Regular,Sunny,19.2,Chole Bhature,4.8,600,409.0,361.3,422,400,0.0,424,2
+2025-12-11,Boys Hostel 1,Lunch,Thursday,3,12,0,0,Regular,Sunny,19.2,Dal Makhani & Jeera Rice,4.3,600,523.0,508.0,535,562,9.45,552,17
+2025-12-11,Boys Hostel 1,Snacks,Thursday,3,12,0,0,Regular,Sunny,19.2,Biscuits & Tea,2.5,600,289.0,293.7,255,309,18.9,263,8
+2025-12-11,Boys Hostel 1,Dinner,Thursday,3,12,0,0,Regular,Sunny,19.2,Soyabean Curry & Roti,2.3,600,537.0,521.0,457,550,32.55,468,11
+2025-12-11,Boys Hostel 2,Breakfast,Thursday,3,12,0,0,Regular,Sunny,,Aloo Paratha & Curd,4.6,446,274.0,234.4,264,279,5.25,264,0
+2025-12-11,Boys Hostel 2,Lunch,Thursday,3,12,0,0,Regular,Sunny,19.2,Hyderabadi Veg Biryani & Raita,4.9,446,374.0,420.4,414,410,0.0,433,19
+2025-12-11,Boys Hostel 2,Snacks,Thursday,3,12,0,0,Regular,Sunny,19.2,Bread Pakora & Chutney,4.0,446,193.0,223.4,226,237,3.85,224,2
+2025-12-11,Boys Hostel 2,Dinner,Thursday,3,12,0,0,Regular,Sunny,19.2,Dal Tadka & Jeera Rice,3.7,446,334.0,384.1,350,405,19.25,377,27
+2025-12-11,Girls Hostel 1,Breakfast,Thursday,3,12,0,0,Regular,Sunny,19.2,Plain Dalia & Sprouts,1.9,497,349.0,332.9,296,362,23.1,301,5
+2025-12-11,Girls Hostel 1,Lunch,Thursday,3,12,0,0,Regular,Sunny,,Lauki Sabzi & Tawa Roti,1.8,497,454.0,428.9,375,461,30.1,376,1
+2025-12-11,Girls Hostel 1,Snacks,Thursday,3,12,0,0,Regular,Sunny,19.2,Biscuits & Tea,2.5,497,314.0,299.9,272,301,10.15,259,13
+2025-12-11,Girls Hostel 1,Dinner,Thursday,3,12,0,0,Regular,Sunny,19.2,Soyabean Curry & Roti,2.3,497,449.0,388.4,347,425,27.3,359,12
+2025-12-11,Main Canteen,Breakfast,Thursday,3,12,0,0,Regular,Sunny,19.2,Bread Omelette / Toast,3.5,855,400.0,354.9,369,427,20.3,383,14
+2025-12-11,Main Canteen,Lunch,Thursday,3,12,0,0,Regular,Sunny,19.2,Tinda Masala & Plain Dal,1.6,855,661.0,652.4,647,832,64.75,636,11
+2025-12-11,Main Canteen,Snacks,Thursday,3,12,0,0,Regular,Sunny,19.2,Boiled Chana Chaat,2.1,855,595.0,541.9,495,594,34.65,493,2
+2025-12-11,Main Canteen,Dinner,Thursday,3,12,0,0,Regular,Sunny,19.2,Egg Curry / Mushroom Masala,4.1,855,440.0,457.9,487,523,12.6,490,3
+2025-12-12,Boys Hostel 1,Breakfast,Friday,4,12,0,0,Regular,Sunny,19.8,Aloo Paratha & Curd,4.6,599,422.0,368.7,439,399,0.0,412,27
+2025-12-12,Boys Hostel 1,Lunch,Friday,4,12,0,0,Regular,Sunny,19.8,Tinda Masala & Plain Dal,1.6,599,535.0,510.7,446,561,40.25,449,3
+2025-12-12,Boys Hostel 1,Snacks,Friday,4,12,0,0,Regular,Sunny,19.8,Samosa & Masala Chai,4.7,599,255.0,286.6,279,309,10.5,297,18
+2025-12-12,Boys Hostel 1,Dinner,Friday,4,12,0,0,Regular,Sunny,,Egg Curry / Mushroom Masala,4.1,599,457.0,518.7,508,549,14.35,514,6
+2025-12-12,Boys Hostel 2,Breakfast,Friday,4,12,0,0,Regular,Sunny,,Chole Bhature,4.8,442,264.0,234.4,281,276,0.0,265,16
+2025-12-12,Boys Hostel 2,Lunch,Friday,4,12,0,0,Regular,Sunny,19.8,Rajma Chawal & Papad,4.6,442,414.0,416.4,403,406,1.05,400,3
+2025-12-12,Boys Hostel 2,Snacks,Friday,4,12,0,0,Regular,Sunny,19.8,Aloo Tikki Chaat,4.2,442,226.0,222.7,220,235,5.25,224,4
+2025-12-12,Boys Hostel 2,Dinner,Friday,4,12,0,0,Regular,Sunny,19.8,Soyabean Curry & Roti,2.3,442,350.0,374.9,340,402,21.7,339,1
+2025-12-12,Girls Hostel 1,Breakfast,Friday,4,12,0,0,Regular,Sunny,19.8,Poha & Jalebi,4.1,495,296.0,331.0,336,361,8.75,339,3
+2025-12-12,Girls Hostel 1,Lunch,Friday,4,12,0,0,Regular,Sunny,19.8,Chole Chawal & Salad,4.4,495,375.0,417.9,430,459,10.15,428,2
+2025-12-12,Girls Hostel 1,Snacks,Friday,4,12,0,0,Regular,Sunny,19.8,Aloo Tikki Chaat,4.2,495,272.0,300.3,297,299,0.7,291,6
+2025-12-12,Girls Hostel 1,Dinner,Friday,4,12,0,0,Regular,Sunny,19.8,Simple Khichdi & Kadhi,2.0,495,347.0,387.7,329,424,33.25,349,20
+2025-12-12,Main Canteen,Breakfast,Friday,4,12,0,0,Regular,Sunny,19.8,Chole Bhature,4.8,858,369.0,345.6,416,429,4.55,429,13
+2025-12-12,Main Canteen,Lunch,Friday,4,12,0,0,Regular,Sunny,19.8,Rajma Chawal & Papad,4.6,858,647.0,647.6,797,835,13.3,794,3
+2025-12-12,Main Canteen,Snacks,Friday,4,12,0,0,Regular,Sunny,,Veg Maggi & Cold Coffee,4.5,858,495.0,543.7,620,596,0.0,648,28
+2025-12-12,Main Canteen,Dinner,Friday,4,12,0,0,Regular,Sunny,19.8,Egg Curry / Mushroom Masala,4.1,858,487.0,450.9,496,525,10.15,491,5
+2025-12-13,Boys Hostel 1,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.2,Idli Vada & Chutney,3.9,593,439.0,383.3,339,395,19.6,345,6
+2025-12-13,Boys Hostel 1,Lunch,Saturday,5,12,1,0,Regular,Cold,10.2,Dal Makhani & Jeera Rice,4.3,593,446.0,503.7,512,556,15.4,531,19
+2025-12-13,Boys Hostel 1,Snacks,Saturday,5,12,1,0,Regular,Cold,10.2,Samosa & Masala Chai,4.7,593,279.0,282.1,296,306,3.5,317,21
+2025-12-13,Boys Hostel 1,Dinner,Saturday,5,12,1,0,Regular,Cold,,Paneer Butter Masala & Naan,4.9,593,508.0,524.4,559,544,0.0,563,4
+2025-12-13,Boys Hostel 2,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.2,Bread Omelette / Toast,3.5,447,281.0,240.9,217,279,21.7,237,20
+2025-12-13,Boys Hostel 2,Lunch,Saturday,5,12,1,0,Regular,Cold,10.2,Chole Chawal & Salad,4.4,447,403.0,412.9,400,411,3.85,402,2
+2025-12-13,Boys Hostel 2,Snacks,Saturday,5,12,1,0,Regular,Cold,10.2,Bread Pakora & Chutney,4.0,447,220.0,222.6,232,238,2.1,229,3
+2025-12-13,Boys Hostel 2,Dinner,Saturday,5,12,1,0,Regular,Cold,10.2,Dal Tadka & Jeera Rice,3.7,447,340.0,364.4,346,406,21.0,353,7
+2025-12-13,Girls Hostel 1,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.2,Aloo Paratha & Curd,4.6,504,336.0,323.3,314,367,18.55,328,14
+2025-12-13,Girls Hostel 1,Lunch,Saturday,5,12,1,0,Regular,Cold,10.2,Kadhi Pakora & Rice,3.8,504,430.0,423.6,445,468,8.05,446,1
+2025-12-13,Girls Hostel 1,Snacks,Saturday,5,12,1,0,Regular,Cold,10.2,Pav Bhaji,4.6,504,297.0,301.9,350,305,0.0,330,20
+2025-12-13,Girls Hostel 1,Dinner,Saturday,5,12,1,0,Regular,Cold,10.2,Kadhai Paneer & Roti,4.6,504,329.0,387.9,417,431,4.9,413,4
+2025-12-13,Main Canteen,Breakfast,Saturday,5,12,1,0,Regular,Cold,10.2,Masala Dosa & Sambar,4.7,846,416.0,343.9,285,423,48.3,292,7
+2025-12-13,Main Canteen,Lunch,Saturday,5,12,1,0,Regular,Cold,10.2,Dal Makhani & Jeera Rice,4.3,846,797.0,646.3,531,824,102.55,563,32
+2025-12-13,Main Canteen,Snacks,Saturday,5,12,1,0,Regular,Cold,10.2,Veg Maggi & Cold Coffee,4.5,846,620.0,542.9,488,587,34.65,466,22
+2025-12-13,Main Canteen,Dinner,Saturday,5,12,1,0,Regular,Cold,10.2,Kadhai Paneer & Roti,4.6,846,496.0,451.3,344,517,60.55,374,30
+2025-12-14,Boys Hostel 1,Breakfast,Sunday,6,12,1,0,Regular,Sunny,22.9,Masala Dosa & Sambar,4.7,601,339.0,379.7,303,401,34.3,325,22
+2025-12-14,Boys Hostel 1,Lunch,Sunday,6,12,1,0,Regular,Sunny,22.9,Dal Makhani & Jeera Rice,4.3,601,512.0,502.1,504,563,20.65,504,0
+2025-12-14,Boys Hostel 1,Snacks,Sunday,6,12,1,0,Regular,Sunny,22.9,Pav Bhaji,4.6,601,296.0,279.7,285,310,8.75,282,3
+2025-12-14,Boys Hostel 1,Dinner,Sunday,6,12,1,0,Regular,Sunny,22.9,Kadhai Paneer & Roti,4.6,601,559.0,520.3,543,551,2.8,541,2
+2025-12-14,Boys Hostel 2,Breakfast,Sunday,6,12,1,0,Regular,Sunny,22.9,Masala Dosa & Sambar,4.7,457,217.0,239.0,210,286,26.6,220,10
+2025-12-14,Boys Hostel 2,Lunch,Sunday,6,12,1,0,Regular,Sunny,22.9,Kadhi Pakora & Rice,3.8,457,400.0,405.4,349,420,24.85,367,18
+2025-12-14,Boys Hostel 2,Snacks,Sunday,6,12,1,0,Regular,Sunny,22.9,Pav Bhaji,4.6,457,232.0,221.6,212,243,10.85,215,3
+2025-12-14,Boys Hostel 2,Dinner,Sunday,6,12,1,0,Regular,Sunny,22.9,Kadhai Paneer & Roti,4.6,457,346.0,360.4,358,415,19.95,356,2
+2025-12-14,Girls Hostel 1,Breakfast,Sunday,6,12,1,0,Regular,Sunny,22.9,Aloo Paratha & Curd,4.6,498,314.0,327.6,297,363,23.1,294,3
+2025-12-14,Girls Hostel 1,Lunch,Sunday,6,12,1,0,Regular,Sunny,22.9,Hyderabadi Veg Biryani & Raita,4.9,498,445.0,421.6,441,462,7.35,445,4
+2025-12-14,Girls Hostel 1,Snacks,Sunday,6,12,1,0,Regular,Sunny,22.9,Samosa & Masala Chai,4.7,498,350.0,302.4,292,301,3.15,294,2
+2025-12-14,Girls Hostel 1,Dinner,Sunday,6,12,1,0,Regular,Sunny,22.9,Paneer Butter Masala & Naan,4.9,498,417.0,392.4,410,426,5.6,402,8
+2025-12-14,Main Canteen,Breakfast,Sunday,6,12,1,0,Regular,Sunny,22.9,Bread Omelette / Toast,3.5,843,285.0,348.0,204,421,75.95,195,9
+2025-12-14,Main Canteen,Lunch,Sunday,6,12,1,0,Regular,Sunny,22.9,Dal Makhani & Jeera Rice,4.3,843,531.0,644.1,496,821,113.75,497,1
+2025-12-14,Main Canteen,Snacks,Sunday,6,12,1,0,Regular,Sunny,22.9,Pav Bhaji,4.6,843,488.0,543.7,426,585,55.65,412,14
+2025-12-14,Main Canteen,Dinner,Sunday,6,12,1,0,Regular,Sunny,22.9,Kadhai Paneer & Roti,4.6,843,344.0,452.7,312,516,71.4,337,25
+2025-12-15,Boys Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Aloo Paratha & Curd,4.6,568,303.0,376.7,100,170,24.5,137,37
+2025-12-15,Boys Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Rajma Chawal & Papad,4.6,568,504.0,506.0,135,239,36.4,411,276
+2025-12-15,Boys Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Pav Bhaji,4.6,568,285.0,281.4,82,132,17.5,127,45
+2025-12-15,Boys Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Dal Tadka & Jeera Rice,3.7,568,543.0,528.6,135,234,34.65,355,220
+2025-12-15,Boys Hostel 2,Breakfast,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Upma & Banana,2.4,434,,241.3,57,122,22.75,58,1
+2025-12-15,Boys Hostel 2,Lunch,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Chole Chawal & Salad,4.4,434,349.0,394.9,98,179,28.35,157,59
+2025-12-15,Boys Hostel 2,Snacks,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Pav Bhaji,4.6,434,212.0,218.0,61,104,15.05,116,55
+2025-12-15,Boys Hostel 2,Dinner,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Mix Veg & Dal Fry,3.1,434,358.0,357.4,87,177,31.5,90,3
+2025-12-15,Girls Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Poha & Jalebi,4.1,472,297.0,328.4,93,155,21.7,120,27
+2025-12-15,Girls Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Lauki Sabzi & Tawa Roti,1.8,472,441.0,422.6,90,197,37.45,146,56
+2025-12-15,Girls Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Samosa & Masala Chai,4.7,472,292.0,298.4,63,128,22.75,116,53
+2025-12-15,Girls Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Soyabean Curry & Roti,2.3,472,410.0,400.6,77,182,36.75,164,87
+2025-12-15,Main Canteen,Breakfast,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Aloo Paratha & Curd,4.6,820,204.0,345.1,100,184,29.4,170,70
+2025-12-15,Main Canteen,Lunch,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Kadhi Pakora & Rice,3.8,820,496.0,644.7,201,359,55.3,484,283
+2025-12-15,Main Canteen,Snacks,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Veg Maggi & Cold Coffee,4.5,820,426.0,539.1,172,256,29.4,378,206
+2025-12-15,Main Canteen,Dinner,Monday,0,12,0,0,Semester_Break,Sunny,13.1,Dal Tadka & Jeera Rice,3.7,820,312.0,448.1,121,226,36.75,164,43
+2025-12-16,Boys Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Idli Vada & Chutney,3.9,580,100.0,345.3,92,174,28.7,117,25
+2025-12-16,Boys Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Chole Chawal & Salad,4.4,580,135.0,452.3,146,244,34.3,137,9
+2025-12-16,Boys Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Samosa & Masala Chai,4.7,580,82.0,249.7,64,134,24.5,102,38
+2025-12-16,Boys Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Paneer Butter Masala & Naan,4.9,580,135.0,466.9,149,239,31.5,123,26
+2025-12-16,Boys Hostel 2,Breakfast,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Bread Omelette / Toast,3.5,426,57.0,218.1,54,120,23.1,73,19
+2025-12-16,Boys Hostel 2,Lunch,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Lauki Sabzi & Tawa Roti,1.8,426,98.0,346.6,79,176,33.95,99,20
+2025-12-16,Boys Hostel 2,Snacks,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Biscuits & Tea,2.5,426,61.0,192.4,45,102,19.95,58,13
+2025-12-16,Boys Hostel 2,Dinner,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Dal Tadka & Jeera Rice,3.7,426,87.0,316.0,92,174,28.7,89,3
+2025-12-16,Girls Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Upma & Banana,2.4,473,93.0,293.6,79,155,26.6,93,14
+2025-12-16,Girls Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Tinda Masala & Plain Dal,1.6,473,90.0,383.4,74,197,43.05,92,18
+2025-12-16,Girls Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Bread Pakora & Chutney,4.0,473,63.0,266.1,78,129,17.85,79,1
+2025-12-16,Girls Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Egg Curry / Mushroom Masala,4.1,473,77.0,352.1,104,182,27.3,111,7
+2025-12-16,Main Canteen,Breakfast,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Masala Dosa & Sambar,4.7,827,100.0,302.0,100,186,30.1,138,38
+2025-12-16,Main Canteen,Lunch,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Dal Makhani & Jeera Rice,4.3,827,201.0,585.6,203,362,55.65,202,1
+2025-12-16,Main Canteen,Snacks,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Samosa & Masala Chai,4.7,827,172.0,479.0,168,258,31.5,146,22
+2025-12-16,Main Canteen,Dinner,Tuesday,1,12,0,0,Semester_Break,Sunny,18.8,Simple Khichdi & Kadhi,2.0,827,121.0,391.7,101,228,44.45,134,33
+2025-12-17,Boys Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Plain Dalia & Sprouts,1.9,574,92.0,300.6,89,172,29.05,98,9
+2025-12-17,Boys Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Rajma Chawal & Papad,4.6,574,146.0,400.1,150,242,32.2,204,54
+2025-12-17,Boys Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Pav Bhaji,4.6,574,64.0,221.4,97,133,12.6,116,19
+2025-12-17,Boys Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Dal Tadka & Jeera Rice,3.7,574,149.0,412.6,135,237,35.7,140,5
+2025-12-17,Boys Hostel 2,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Upma & Banana,2.4,418,54.0,193.9,60,118,20.3,73,13
+2025-12-17,Boys Hostel 2,Lunch,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Lauki Sabzi & Tawa Roti,1.8,418,79.0,302.4,81,173,32.2,91,10
+2025-12-17,Boys Hostel 2,Snacks,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Veg Maggi & Cold Coffee,4.5,418,45.0,169.9,54,100,16.1,86,32
+2025-12-17,Boys Hostel 2,Dinner,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Soyabean Curry & Roti,2.3,418,92.0,272.4,94,171,26.95,97,3
+2025-12-17,Girls Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Masala Dosa & Sambar,4.7,470,79.0,252.0,97,154,19.95,120,23
+2025-12-17,Girls Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Aloo Gobi & Dal Fry,3.2,470,74.0,329.9,106,196,31.5,111,5
+2025-12-17,Girls Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Samosa & Masala Chai,4.7,470,78.0,238.0,84,128,15.4,110,26
+2025-12-17,Girls Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Egg Curry / Mushroom Masala,4.1,470,104.0,304.7,107,181,25.9,127,20
+2025-12-17,Main Canteen,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Chole Bhature,4.8,835,100.0,267.7,120,188,23.8,160,40
+2025-12-17,Main Canteen,Lunch,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Lauki Sabzi & Tawa Roti,1.8,835,203.0,505.1,167,366,69.65,215,48
+2025-12-17,Main Canteen,Snacks,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Bread Pakora & Chutney,4.0,835,168.0,423.4,160,261,35.35,195,35
+2025-12-17,Main Canteen,Dinner,Wednesday,2,12,0,0,Semester_Break,Cold,9.1,Egg Curry / Mushroom Masala,4.1,835,101.0,328.7,124,230,37.1,187,63
+2025-12-18,Boys Hostel 1,Breakfast,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Masala Dosa & Sambar,4.7,566,89.0,254.9,91,170,27.65,111,20
+2025-12-18,Boys Hostel 1,Lunch,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Kadhi Pakora & Rice,3.8,566,150.0,346.9,120,239,41.65,143,23
+2025-12-18,Boys Hostel 1,Snacks,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Biscuits & Tea,2.5,566,97.0,194.0,60,131,24.85,93,33
+2025-12-18,Boys Hostel 1,Dinner,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Mix Veg & Dal Fry,3.1,566,135.0,355.1,115,234,41.65,126,11
+2025-12-18,Boys Hostel 2,Breakfast,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Plain Dalia & Sprouts,1.9,433,60.0,163.3,54,122,23.8,66,12
+2025-12-18,Boys Hostel 2,Lunch,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Chole Chawal & Salad,4.4,433,81.0,260.6,94,179,29.75,99,5
+2025-12-18,Boys Hostel 2,Snacks,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Pav Bhaji,4.6,433,54.0,150.0,61,104,15.05,70,9
+2025-12-18,Boys Hostel 2,Dinner,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Paneer Butter Masala & Naan,4.9,433,94.0,238.1,108,177,24.15,111,3
+2025-12-18,Girls Hostel 1,Breakfast,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Chole Bhature,4.8,477,97.0,216.0,79,157,27.3,112,33
+2025-12-18,Girls Hostel 1,Lunch,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Tinda Masala & Plain Dal,1.6,477,106.0,280.1,84,199,40.25,95,11
+2025-12-18,Girls Hostel 1,Snacks,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Pav Bhaji,4.6,477,84.0,205.1,74,130,19.6,95,21
+2025-12-18,Girls Hostel 1,Dinner,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Egg Curry / Mushroom Masala,4.1,477,107.0,255.9,114,184,24.5,120,6
+2025-12-18,Main Canteen,Breakfast,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Idli Vada & Chutney,3.9,816,120.0,227.7,102,184,28.7,135,33
+2025-12-18,Main Canteen,Lunch,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Chole Chawal & Salad,4.4,816,167.0,434.6,198,357,55.65,151,47
+2025-12-18,Main Canteen,Snacks,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Pav Bhaji,4.6,816,160.0,361.3,161,255,32.9,137,24
+2025-12-18,Main Canteen,Dinner,Thursday,3,12,0,0,Semester_Break,Sunny,18.7,Kadhai Paneer & Roti,4.6,816,124.0,283.6,138,225,30.45,150,12
+2025-12-19,Boys Hostel 1,Breakfast,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Plain Dalia & Sprouts,1.9,566,91.0,207.6,72,170,34.3,85,13
+2025-12-19,Boys Hostel 1,Lunch,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Chole Chawal & Salad,4.4,566,120.0,287.6,132,239,37.45,140,8
+2025-12-19,Boys Hostel 1,Snacks,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Boiled Chana Chaat,2.1,566,60.0,166.1,67,131,22.4,71,4
+2025-12-19,Boys Hostel 1,Dinner,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Dal Tadka & Jeera Rice,3.7,566,115.0,306.3,128,234,37.1,121,7
+2025-12-19,Boys Hostel 2,Breakfast,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Chole Bhature,4.8,434,54.0,133.3,73,122,17.15,84,11
+2025-12-19,Boys Hostel 2,Lunch,Friday,4,12,0,0,Semester_Break,Sunny,,Dal Makhani & Jeera Rice,4.3,434,94.0,214.9,102,179,26.95,107,5
+2025-12-19,Boys Hostel 2,Snacks,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Aloo Tikki Chaat,4.2,434,61.0,126.4,59,104,15.75,70,11
+2025-12-19,Boys Hostel 2,Dinner,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Paneer Butter Masala & Naan,4.9,434,108.0,203.6,102,177,26.25,117,15
+2025-12-19,Girls Hostel 1,Breakfast,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Idli Vada & Chutney,3.9,469,79.0,185.0,74,154,28.0,83,9
+2025-12-19,Girls Hostel 1,Lunch,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Hyderabadi Veg Biryani & Raita,4.9,469,84.0,238.6,106,196,31.5,110,4
+2025-12-19,Girls Hostel 1,Snacks,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Biscuits & Tea,2.5,469,74.0,176.9,55,128,25.55,77,22
+2025-12-19,Girls Hostel 1,Dinner,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Simple Khichdi & Kadhi,2.0,469,114.0,222.6,92,181,31.15,97,5
+2025-12-19,Main Canteen,Breakfast,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Plain Dalia & Sprouts,1.9,826,102.0,189.6,86,186,35.0,96,10
+2025-12-19,Main Canteen,Lunch,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Tinda Masala & Plain Dal,1.6,826,198.0,370.4,157,362,71.75,153,4
+2025-12-19,Main Canteen,Snacks,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Veg Maggi & Cold Coffee,4.5,826,161.0,313.6,162,258,33.6,161,1
+2025-12-19,Main Canteen,Dinner,Friday,4,12,0,0,Semester_Break,Sunny,22.0,Egg Curry / Mushroom Masala,4.1,826,138.0,233.7,120,227,37.45,145,25
+2025-12-20,Boys Hostel 1,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Aloo Paratha & Curd,4.6,580,72.0,155.1,87,174,30.45,87,0
+2025-12-20,Boys Hostel 1,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Rajma Chawal & Papad,4.6,580,132.0,242.7,121,244,43.05,134,13
+2025-12-20,Boys Hostel 1,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Pav Bhaji,4.6,580,67.0,135.9,68,134,23.1,98,30
+2025-12-20,Boys Hostel 1,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Paneer Butter Masala & Naan,4.9,580,128.0,252.0,137,239,35.7,136,1
+2025-12-20,Boys Hostel 2,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Bread Omelette / Toast,3.5,433,73.0,103.6,50,122,25.2,68,18
+2025-12-20,Boys Hostel 2,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Dal Makhani & Jeera Rice,4.3,433,102.0,171.9,90,179,31.15,101,11
+2025-12-20,Boys Hostel 2,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Pav Bhaji,4.6,433,59.0,103.4,53,104,17.85,73,20
+2025-12-20,Boys Hostel 2,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Mix Veg & Dal Fry,3.1,433,102.0,169.6,93,177,29.4,88,5
+2025-12-20,Girls Hostel 1,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Chole Bhature,4.8,473,74.0,147.6,89,155,23.1,90,1
+2025-12-20,Girls Hostel 1,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Hyderabadi Veg Biryani & Raita,4.9,473,106.0,192.3,96,197,35.35,117,21
+2025-12-20,Girls Hostel 1,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Samosa & Masala Chai,4.7,473,55.0,142.3,57,129,25.2,90,33
+2025-12-20,Girls Hostel 1,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Dal Tadka & Jeera Rice,3.7,473,92.0,188.7,89,182,32.55,100,11
+2025-12-20,Main Canteen,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Masala Dosa & Sambar,4.7,829,86.0,142.4,60,187,44.45,78,18
+2025-12-20,Main Canteen,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Dal Makhani & Jeera Rice,4.3,829,157.0,279.0,129,363,81.9,137,8
+2025-12-20,Main Canteen,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Pav Bhaji,4.6,829,162.0,248.1,102,259,54.95,111,9
+2025-12-20,Main Canteen,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,16.0,Paneer Butter Masala & Naan,4.9,829,120.0,180.0,79,228,52.15,110,31
+2025-12-21,Boys Hostel 1,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Masala Dosa & Sambar,4.7,569,87.0,119.1,94,171,26.95,109,15
+2025-12-21,Boys Hostel 1,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Aloo Gobi & Dal Fry,3.2,569,121.0,186.9,120,240,42.0,140,20
+2025-12-21,Boys Hostel 1,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Aloo Tikki Chaat,4.2,569,68.0,103.3,85,132,16.45,100,15
+2025-12-21,Boys Hostel 1,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Kadhai Paneer & Roti,4.6,569,137.0,191.7,144,235,31.85,147,3
+2025-12-21,Boys Hostel 2,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Aloo Paratha & Curd,4.6,424,50.0,79.7,54,119,22.75,63,9
+2025-12-21,Boys Hostel 2,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Chole Chawal & Salad,4.4,424,90.0,127.6,88,175,30.45,107,19
+2025-12-21,Boys Hostel 2,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Veg Maggi & Cold Coffee,4.5,424,53.0,77.9,62,102,14.0,69,7
+2025-12-21,Boys Hostel 2,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Egg Curry / Mushroom Masala,4.1,424,93.0,133.4,98,173,26.25,134,36
+2025-12-21,Girls Hostel 1,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Aloo Paratha & Curd,4.6,476,,115.4,76,156,28.0,85,9
+2025-12-21,Girls Hostel 1,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Kadhi Pakora & Rice,3.8,476,96.0,142.4,113,199,30.1,123,10
+2025-12-21,Girls Hostel 1,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Aloo Tikki Chaat,4.2,476,57.0,100.4,82,130,16.8,98,16
+2025-12-21,Girls Hostel 1,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Kadhai Paneer & Roti,4.6,476,89.0,141.9,99,183,29.4,124,25
+2025-12-21,Main Canteen,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Chole Bhature,4.8,824,60.0,110.3,60,185,43.75,84,24
+2025-12-21,Main Canteen,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Chole Chawal & Salad,4.4,824,129.0,221.6,126,361,82.25,158,32
+2025-12-21,Main Canteen,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Pav Bhaji,4.6,824,102.0,193.0,119,257,48.3,116,3
+2025-12-21,Main Canteen,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,13.2,Paneer Butter Masala & Naan,4.9,824,79.0,142.1,82,227,50.75,119,37
+2025-12-22,Boys Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Cold,6.0,Idli Vada & Chutney,3.9,585,94.0,89.3,110,175,22.75,108,2
+2025-12-22,Boys Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Cold,6.0,Dal Makhani & Jeera Rice,4.3,585,120.0,132.0,150,247,33.95,169,19
+2025-12-22,Boys Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Cold,6.0,Pav Bhaji,4.6,585,85.0,74.7,89,136,16.45,103,14
+2025-12-22,Boys Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Cold,6.0,Mix Veg & Dal Fry,3.1,585,144.0,134.7,126,241,40.25,154,28
+2025-12-22,Boys Hostel 2,Breakfast,Monday,0,12,0,0,Semester_Break,Cold,6.0,Poha & Jalebi,4.1,431,54.0,57.4,75,121,16.1,73,2
+2025-12-22,Boys Hostel 2,Lunch,Monday,0,12,0,0,Semester_Break,Cold,6.0,Tinda Masala & Plain Dal,1.6,431,88.0,90.3,77,178,35.35,91,14
+2025-12-22,Boys Hostel 2,Snacks,Monday,0,12,0,0,Semester_Break,Cold,6.0,Bread Pakora & Chutney,4.0,431,62.0,56.4,70,103,11.55,70,0
+2025-12-22,Boys Hostel 2,Dinner,Monday,0,12,0,0,Semester_Break,Cold,6.0,Simple Khichdi & Kadhi,2.0,431,98.0,96.3,92,176,29.4,95,3
+2025-12-22,Girls Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Cold,6.0,Masala Dosa & Sambar,4.7,476,76.0,83.9,108,156,16.8,115,7
+2025-12-22,Girls Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Cold,6.0,Aloo Gobi & Dal Fry,3.2,476,113.0,95.6,108,199,31.85,108,0
+2025-12-22,Girls Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Cold,6.0,Samosa & Masala Chai,4.7,476,82.0,70.4,97,130,11.55,98,1
+2025-12-22,Girls Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Cold,6.0,Dal Tadka & Jeera Rice,3.7,476,99.0,97.4,102,183,28.35,111,9
+2025-12-22,Main Canteen,Breakfast,Monday,0,12,0,0,Semester_Break,Cold,6.0,Bread Omelette / Toast,3.5,820,60.0,89.7,105,184,27.65,101,4
+2025-12-22,Main Canteen,Lunch,Monday,0,12,0,0,Semester_Break,Cold,6.0,Hyderabadi Veg Biryani & Raita,4.9,820,126.0,168.7,214,359,50.75,221,7
+2025-12-22,Main Canteen,Snacks,Monday,0,12,0,0,Semester_Break,Cold,6.0,Boiled Chana Chaat,2.1,820,119.0,149.1,134,256,42.7,151,17
+2025-12-22,Main Canteen,Dinner,Monday,0,12,0,0,Semester_Break,Cold,6.0,Simple Khichdi & Kadhi,2.0,820,82.0,109.3,114,226,39.2,126,12
+2025-12-23,Boys Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Bread Omelette / Toast,3.5,573,110.0,90.7,94,172,27.3,97,3
+2025-12-23,Boys Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Aloo Gobi & Dal Fry,3.2,573,150.0,134.1,127,242,40.25,140,13
+2025-12-23,Boys Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Pav Bhaji,4.6,573,89.0,75.7,99,133,11.9,96,3
+2025-12-23,Boys Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Paneer Butter Masala & Naan,4.9,573,126.0,133.4,164,237,25.55,159,5
+2025-12-23,Boys Hostel 2,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Bread Omelette / Toast,3.5,434,75.0,60.0,65,122,19.95,68,3
+2025-12-23,Boys Hostel 2,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Lauki Sabzi & Tawa Roti,1.8,434,77.0,87.3,85,179,32.9,88,3
+2025-12-23,Boys Hostel 2,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Boiled Chana Chaat,2.1,434,70.0,57.7,50,104,18.9,58,8
+2025-12-23,Boys Hostel 2,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Mix Veg & Dal Fry,3.1,434,92.0,97.0,93,177,29.4,95,2
+2025-12-23,Girls Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Poha & Jalebi,4.1,470,108.0,86.0,105,154,17.15,103,2
+2025-12-23,Girls Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Rajma Chawal & Papad,4.6,470,108.0,98.1,115,196,28.35,128,13
+2025-12-23,Girls Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Samosa & Masala Chai,4.7,470,97.0,75.3,85,128,15.05,98,13
+2025-12-23,Girls Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Paneer Butter Masala & Naan,4.9,470,102.0,101.0,103,181,27.3,125,22
+2025-12-23,Main Canteen,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Bread Omelette / Toast,3.5,820,105.0,90.4,105,184,27.65,104,1
+2025-12-23,Main Canteen,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Rajma Chawal & Papad,4.6,820,214.0,170.6,214,359,50.75,223,9
+2025-12-23,Main Canteen,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Pav Bhaji,4.6,820,134.0,143.7,181,256,26.25,170,11
+2025-12-23,Main Canteen,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,10.2,Egg Curry / Mushroom Masala,4.1,820,114.0,108.3,131,226,33.25,137,6
+2025-12-24,Boys Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Chole Bhature,4.8,580,94.0,91.0,109,174,22.75,115,6
+2025-12-24,Boys Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Chole Chawal & Salad,4.4,580,127.0,131.4,168,244,26.6,154,14
+2025-12-24,Boys Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Bread Pakora & Chutney,4.0,580,,80.7,78,134,19.6,85,7
+2025-12-24,Boys Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Soyabean Curry & Roti,2.3,580,164.0,135.6,123,239,40.6,136,13
+2025-12-24,Boys Hostel 2,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Masala Dosa & Sambar,4.7,431,65.0,61.6,60,121,21.35,79,19
+2025-12-24,Boys Hostel 2,Lunch,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Chole Chawal & Salad,4.4,431,85.0,88.1,108,178,24.5,100,8
+2025-12-24,Boys Hostel 2,Snacks,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Aloo Tikki Chaat,4.2,431,50.0,58.4,59,103,15.4,57,2
+2025-12-24,Boys Hostel 2,Dinner,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Soyabean Curry & Roti,2.3,431,93.0,97.1,85,176,31.85,87,2
+2025-12-24,Girls Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Upma & Banana,2.4,483,105.0,89.7,79,158,27.65,86,7
+2025-12-24,Girls Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Aloo Gobi & Dal Fry,3.2,483,115.0,104.0,108,202,32.9,110,2
+2025-12-24,Girls Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Veg Maggi & Cold Coffee,4.5,483,85.0,76.3,72,131,20.65,85,13
+2025-12-24,Girls Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Kadhai Paneer & Roti,4.6,483,103.0,100.9,107,186,27.65,120,13
+2025-12-24,Main Canteen,Breakfast,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Plain Dalia & Sprouts,1.9,823,105.0,91.1,81,185,36.4,91,10
+2025-12-24,Main Canteen,Lunch,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Hyderabadi Veg Biryani & Raita,4.9,823,214.0,172.1,215,361,51.1,219,4
+2025-12-24,Main Canteen,Snacks,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Bread Pakora & Chutney,4.0,823,181.0,145.6,136,257,42.35,153,17
+2025-12-24,Main Canteen,Dinner,Wednesday,2,12,0,0,Semester_Break,Cloudy,15.8,Simple Khichdi & Kadhi,2.0,823,131.0,112.6,109,226,40.95,123,14
+2025-12-25,Boys Hostel 1,Breakfast,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Bread Omelette / Toast,3.5,572,109.0,93.9,80,172,32.2,97,17
+2025-12-25,Boys Hostel 1,Lunch,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Lauki Sabzi & Tawa Roti,1.8,572,168.0,134.0,109,241,46.2,141,32
+2025-12-25,Boys Hostel 1,Snacks,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Bread Pakora & Chutney,4.0,572,78.0,78.0,68,133,22.75,91,23
+2025-12-25,Boys Hostel 1,Dinner,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Paneer Butter Masala & Naan,4.9,572,123.0,133.9,138,236,34.3,154,16
+2025-12-25,Boys Hostel 2,Breakfast,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Masala Dosa & Sambar,4.7,432,60.0,61.6,71,121,17.5,75,4
+2025-12-25,Boys Hostel 2,Lunch,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Aloo Gobi & Dal Fry,3.2,432,108.0,92.0,81,179,34.3,94,13
+2025-12-25,Boys Hostel 2,Snacks,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Biscuits & Tea,2.5,432,59.0,59.1,54,103,17.15,57,3
+2025-12-25,Boys Hostel 2,Dinner,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Kadhai Paneer & Roti,4.6,432,85.0,95.9,88,177,31.15,102,14
+2025-12-25,Girls Hostel 1,Breakfast,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Idli Vada & Chutney,3.9,471,79.0,87.1,100,155,19.25,92,8
+2025-12-25,Girls Hostel 1,Lunch,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Hyderabadi Veg Biryani & Raita,4.9,471,108.0,104.3,95,197,35.7,126,31
+2025-12-25,Girls Hostel 1,Snacks,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Biscuits & Tea,2.5,471,72.0,74.6,50,128,27.3,70,20
+2025-12-25,Girls Hostel 1,Dinner,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Kadhai Paneer & Roti,4.6,471,107.0,100.9,101,181,28.0,119,18
+2025-12-25,Main Canteen,Breakfast,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Plain Dalia & Sprouts,1.9,819,81.0,85.6,78,184,37.1,83,5
+2025-12-25,Main Canteen,Lunch,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Rajma Chawal & Papad,4.6,819,215.0,179.0,184,359,61.25,213,29
+2025-12-25,Main Canteen,Snacks,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Aloo Tikki Chaat,4.2,819,136.0,142.1,139,256,40.95,152,13
+2025-12-25,Main Canteen,Dinner,Thursday,3,12,0,1,Semester_Break,Cold,8.5,Egg Curry / Mushroom Masala,4.1,819,109.0,110.4,120,225,36.75,134,14
+2025-12-26,Boys Hostel 1,Breakfast,Friday,4,12,0,0,Semester_Break,Cold,6.6,Upma & Banana,2.4,566,80.0,92.3,87,170,29.05,94,7
+2025-12-26,Boys Hostel 1,Lunch,Friday,4,12,0,0,Semester_Break,Cold,6.6,Chole Chawal & Salad,4.4,566,109.0,132.4,150,239,31.15,159,9
+2025-12-26,Boys Hostel 1,Snacks,Friday,4,12,0,0,Semester_Break,Cold,6.6,Bread Pakora & Chutney,4.0,566,68.0,79.1,79,131,18.2,99,20
+2025-12-26,Boys Hostel 1,Dinner,Friday,4,12,0,0,Semester_Break,Cold,6.6,Mix Veg & Dal Fry,3.1,566,138.0,137.1,129,234,36.75,140,11
+2025-12-26,Boys Hostel 2,Breakfast,Friday,4,12,0,0,Semester_Break,Cold,6.6,Chole Bhature,4.8,429,71.0,64.0,70,121,17.85,82,12
+2025-12-26,Boys Hostel 2,Lunch,Friday,4,12,0,0,Semester_Break,Cold,6.6,Kadhi Pakora & Rice,3.8,429,81.0,90.1,90,177,30.45,101,11
+2025-12-26,Boys Hostel 2,Snacks,Friday,4,12,0,0,Semester_Break,Cold,6.6,Pav Bhaji,4.6,429,54.0,58.1,68,103,12.25,74,6
+2025-12-26,Boys Hostel 2,Dinner,Friday,4,12,0,0,Semester_Break,Cold,6.6,Paneer Butter Masala & Naan,4.9,429,88.0,93.0,111,175,22.4,111,0
+2025-12-26,Girls Hostel 1,Breakfast,Friday,4,12,0,0,Semester_Break,Cold,6.6,Upma & Banana,2.4,466,100.0,90.1,80,153,25.55,89,9
+2025-12-26,Girls Hostel 1,Lunch,Friday,4,12,0,0,Semester_Break,Cold,6.6,Chole Chawal & Salad,4.4,466,95.0,105.9,112,195,29.05,124,12
+2025-12-26,Girls Hostel 1,Snacks,Friday,4,12,0,0,Semester_Break,Cold,6.6,Biscuits & Tea,2.5,466,50.0,71.1,74,127,18.55,71,3
+2025-12-26,Girls Hostel 1,Dinner,Friday,4,12,0,0,Semester_Break,Cold,6.6,Mix Veg & Dal Fry,3.1,466,101.0,99.0,98,180,28.7,103,5
+2025-12-26,Main Canteen,Breakfast,Friday,4,12,0,0,Semester_Break,Cold,6.6,Aloo Paratha & Curd,4.6,816,78.0,82.1,107,184,26.95,116,9
+2025-12-26,Main Canteen,Lunch,Friday,4,12,0,0,Semester_Break,Cold,6.6,Hyderabadi Veg Biryani & Raita,4.9,816,184.0,177.0,229,357,44.8,222,7
+2025-12-26,Main Canteen,Snacks,Friday,4,12,0,0,Semester_Break,Cold,6.6,Biscuits & Tea,2.5,816,139.0,139.0,138,255,40.95,147,9
+2025-12-26,Main Canteen,Dinner,Friday,4,12,0,0,Semester_Break,Cold,6.6,Soyabean Curry & Roti,2.3,816,120.0,107.9,112,225,39.55,133,21
+2025-12-27,Boys Hostel 1,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Chole Bhature,4.8,575,87.0,94.4,93,172,27.65,86,7
+2025-12-27,Boys Hostel 1,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Dal Makhani & Jeera Rice,4.3,575,150.0,135.0,118,242,43.4,134,16
+2025-12-27,Boys Hostel 1,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Veg Maggi & Cold Coffee,4.5,575,79.0,80.9,66,133,23.45,79,13
+2025-12-27,Boys Hostel 1,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Egg Curry / Mushroom Masala,4.1,575,129.0,137.3,107,237,45.5,128,21
+2025-12-27,Boys Hostel 2,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Idli Vada & Chutney,3.9,429,70.0,63.6,53,121,23.8,57,4
+2025-12-27,Boys Hostel 2,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Hyderabadi Veg Biryani & Raita,4.9,429,90.0,88.4,98,177,27.65,103,5
+2025-12-27,Boys Hostel 2,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Boiled Chana Chaat,2.1,429,68.0,59.4,53,103,17.5,46,7
+2025-12-27,Boys Hostel 2,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Paneer Butter Masala & Naan,4.9,429,111.0,94.3,98,175,26.95,98,0
+2025-12-27,Girls Hostel 1,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Poha & Jalebi,4.1,484,80.0,91.0,90,159,24.15,77,13
+2025-12-27,Girls Hostel 1,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Chole Chawal & Salad,4.4,484,112.0,106.7,100,202,35.7,108,8
+2025-12-27,Girls Hostel 1,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Aloo Tikki Chaat,4.2,484,74.0,73.9,71,132,21.35,75,4
+2025-12-27,Girls Hostel 1,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Paneer Butter Masala & Naan,4.9,484,98.0,99.9,102,186,29.4,111,9
+2025-12-27,Main Canteen,Breakfast,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Masala Dosa & Sambar,4.7,831,107.0,85.1,65,187,42.7,72,7
+2025-12-27,Main Canteen,Lunch,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Kadhi Pakora & Rice,3.8,831,229.0,187.3,127,364,82.95,138,11
+2025-12-27,Main Canteen,Snacks,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Bread Pakora & Chutney,4.0,831,138.0,135.6,82,260,62.3,101,19
+2025-12-27,Main Canteen,Dinner,Saturday,5,12,1,0,Semester_Break,Sunny,18.2,Dal Tadka & Jeera Rice,3.7,831,112.0,106.7,68,229,56.35,80,12
+2025-12-28,Boys Hostel 1,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Masala Dosa & Sambar,4.7,576,93.0,95.3,86,173,30.45,91,5
+2025-12-28,Boys Hostel 1,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Chole Chawal & Salad,4.4,576,118.0,134.6,140,243,36.05,151,11
+2025-12-28,Boys Hostel 1,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Veg Maggi & Cold Coffee,4.5,576,66.0,80.6,87,134,16.45,81,6
+2025-12-28,Boys Hostel 1,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Dal Tadka & Jeera Rice,3.7,576,107.0,133.0,118,238,42.0,130,12
+2025-12-28,Boys Hostel 2,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Masala Dosa & Sambar,4.7,420,53.0,64.0,56,118,21.7,56,0
+2025-12-28,Boys Hostel 2,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Hyderabadi Veg Biryani & Raita,4.9,420,98.0,89.6,99,174,26.25,106,7
+2025-12-28,Boys Hostel 2,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Veg Maggi & Cold Coffee,4.5,420,53.0,59.4,66,101,12.25,61,5
+2025-12-28,Boys Hostel 2,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Dal Tadka & Jeera Rice,3.7,420,98.0,95.0,92,172,28.0,98,6
+2025-12-28,Girls Hostel 1,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Masala Dosa & Sambar,4.7,481,90.0,91.1,69,158,31.15,93,24
+2025-12-28,Girls Hostel 1,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Hyderabadi Veg Biryani & Raita,4.9,481,100.0,107.3,113,201,30.8,125,12
+2025-12-28,Girls Hostel 1,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Bread Pakora & Chutney,4.0,481,71.0,75.9,80,131,17.85,76,4
+2025-12-28,Girls Hostel 1,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Mix Veg & Dal Fry,3.1,481,102.0,101.7,98,185,30.45,108,10
+2025-12-28,Main Canteen,Breakfast,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Chole Bhature,4.8,821,65.0,85.9,61,185,43.4,67,6
+2025-12-28,Main Canteen,Lunch,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Aloo Gobi & Dal Fry,3.2,821,127.0,187.0,126,360,81.9,144,18
+2025-12-28,Main Canteen,Snacks,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Bread Pakora & Chutney,4.0,821,82.0,132.7,104,257,53.55,104,0
+2025-12-28,Main Canteen,Dinner,Sunday,6,12,1,0,Semester_Break,Rainy,10.9,Kadhai Paneer & Roti,4.6,821,68.0,105.1,95,226,45.85,98,3
+2025-12-29,Boys Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Masala Dosa & Sambar,4.7,567,86.0,94.1,107,170,22.05,108,1
+2025-12-29,Boys Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Lauki Sabzi & Tawa Roti,1.8,567,140.0,137.4,115,239,43.4,130,15
+2025-12-29,Boys Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Veg Maggi & Cold Coffee,4.5,567,,80.9,73,131,20.3,98,25
+2025-12-29,Boys Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Dal Tadka & Jeera Rice,3.7,567,118.0,129.3,128,234,37.1,133,5
+2025-12-29,Boys Hostel 2,Breakfast,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Upma & Banana,2.4,431,56.0,64.3,57,121,22.4,59,2
+2025-12-29,Boys Hostel 2,Lunch,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Hyderabadi Veg Biryani & Raita,4.9,431,99.0,91.1,104,178,25.9,121,17
+2025-12-29,Boys Hostel 2,Snacks,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Pav Bhaji,4.6,431,66.0,60.0,66,103,12.95,67,1
+2025-12-29,Boys Hostel 2,Dinner,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Paneer Butter Masala & Naan,4.9,431,92.0,94.1,93,176,29.05,108,15
+2025-12-29,Girls Hostel 1,Breakfast,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Bread Omelette / Toast,3.5,467,69.0,90.1,84,153,24.15,82,2
+2025-12-29,Girls Hostel 1,Lunch,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Lauki Sabzi & Tawa Roti,1.8,467,113.0,107.3,97,195,34.3,96,1
+2025-12-29,Girls Hostel 1,Snacks,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Boiled Chana Chaat,2.1,467,80.0,75.6,63,127,22.4,66,3
+2025-12-29,Girls Hostel 1,Dinner,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Kadhai Paneer & Roti,4.6,467,98.0,101.6,101,180,27.65,110,9
+2025-12-29,Main Canteen,Breakfast,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Masala Dosa & Sambar,4.7,829,61.0,86.0,112,187,26.25,118,6
+2025-12-29,Main Canteen,Lunch,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Chole Chawal & Salad,4.4,829,126.0,187.0,211,363,53.2,213,2
+2025-12-29,Main Canteen,Snacks,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Veg Maggi & Cold Coffee,4.5,829,104.0,130.6,150,259,38.15,154,4
+2025-12-29,Main Canteen,Dinner,Monday,0,12,0,0,Semester_Break,Cloudy,13.6,Kadhai Paneer & Roti,4.6,829,95.0,107.0,130,228,34.3,137,7
+2025-12-30,Boys Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Plain Dalia & Sprouts,1.9,578,107.0,93.7,84,173,31.15,92,8
+2025-12-30,Boys Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Rajma Chawal & Papad,4.6,578,115.0,132.4,138,244,37.1,162,24
+2025-12-30,Boys Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,,Aloo Tikki Chaat,4.2,578,73.0,78.6,97,134,12.95,93,4
+2025-12-30,Boys Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Mix Veg & Dal Fry,3.1,578,128.0,129.6,112,239,44.45,140,28
+2025-12-30,Boys Hostel 2,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Plain Dalia & Sprouts,1.9,419,57.0,61.7,45,118,25.55,61,16
+2025-12-30,Boys Hostel 2,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Lauki Sabzi & Tawa Roti,1.8,419,104.0,95.0,82,173,31.85,94,12
+2025-12-30,Boys Hostel 2,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Veg Maggi & Cold Coffee,4.5,419,66.0,59.4,74,100,9.1,75,1
+2025-12-30,Boys Hostel 2,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Soyabean Curry & Roti,2.3,419,93.0,94.3,85,171,30.1,89,4
+2025-12-30,Girls Hostel 1,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Chole Bhature,4.8,477,84.0,86.7,91,157,23.1,111,20
+2025-12-30,Girls Hostel 1,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Rajma Chawal & Papad,4.6,477,97.0,105.7,124,199,26.25,133,9
+2025-12-30,Girls Hostel 1,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Aloo Tikki Chaat,4.2,477,63.0,70.7,88,130,14.7,84,4
+2025-12-30,Girls Hostel 1,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Kadhai Paneer & Roti,4.6,477,101.0,101.4,103,184,28.35,125,22
+2025-12-30,Main Canteen,Breakfast,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Idli Vada & Chutney,3.9,832,112.0,87.0,106,187,28.35,120,14
+2025-12-30,Main Canteen,Lunch,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Hyderabadi Veg Biryani & Raita,4.9,832,211.0,186.6,220,364,50.4,268,48
+2025-12-30,Main Canteen,Snacks,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Bread Pakora & Chutney,4.0,832,150.0,132.9,157,260,36.05,201,44
+2025-12-30,Main Canteen,Dinner,Tuesday,1,12,0,0,Semester_Break,Cold,6.0,Soyabean Curry & Roti,2.3,832,130.0,109.3,127,229,35.7,167,40
+2025-12-31,Boys Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Upma & Banana,2.4,573,84.0,92.3,88,172,29.4,82,6
+2025-12-31,Boys Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Chole Chawal & Salad,4.4,573,138.0,134.0,140,242,35.7,148,8
+2025-12-31,Boys Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Pav Bhaji,4.6,573,97.0,78.3,70,133,22.05,84,14
+2025-12-31,Boys Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Simple Khichdi & Kadhi,2.0,573,112.0,122.1,109,237,44.8,106,3
+2025-12-31,Boys Hostel 2,Breakfast,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Plain Dalia & Sprouts,1.9,430,45.0,58.9,62,121,20.65,59,3
+2025-12-31,Boys Hostel 2,Lunch,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Lauki Sabzi & Tawa Roti,1.8,430,82.0,94.6,75,178,36.05,84,9
+2025-12-31,Boys Hostel 2,Snacks,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Aloo Tikki Chaat,4.2,430,74.0,62.9,59,103,15.4,61,2
+2025-12-31,Boys Hostel 2,Dinner,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Kadhai Paneer & Roti,4.6,430,85.0,93.1,108,176,23.8,95,13
+2025-12-31,Girls Hostel 1,Breakfast,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Idli Vada & Chutney,3.9,466,91.0,84.7,89,153,22.4,90,1
+2025-12-31,Girls Hostel 1,Lunch,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Aloo Gobi & Dal Fry,3.2,466,124.0,107.0,99,195,33.6,101,2
+2025-12-31,Girls Hostel 1,Snacks,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Biscuits & Tea,2.5,466,88.0,71.1,58,127,24.15,64,6
+2025-12-31,Girls Hostel 1,Dinner,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Dal Tadka & Jeera Rice,3.7,466,103.0,101.4,93,180,30.45,98,5
+2025-12-31,Main Canteen,Breakfast,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Chole Bhature,4.8,829,106.0,87.1,104,187,29.05,114,10
+2025-12-31,Main Canteen,Lunch,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Dal Makhani & Jeera Rice,4.3,829,220.0,187.4,199,363,57.4,212,13
+2025-12-31,Main Canteen,Snacks,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Samosa & Masala Chai,4.7,829,157.0,129.4,164,259,33.25,162,2
+2025-12-31,Main Canteen,Dinner,Wednesday,2,12,0,0,Semester_Break,Sunny,19.5,Paneer Butter Masala & Naan,4.9,829,,108.7,145,228,29.05,127,18
